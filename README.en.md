@@ -9,12 +9,12 @@
 <h1 align="center">music-creator</h1>
 
 <p align="center">
-  <strong>Give Codex an image or a sentence to arrange a 15-second soundtrack.</strong><br>
-  Select local CC0 stems, bring instruments in and out by the bar, and export the mix with an editable recipe.
+  <strong>Turn an image or a sentence into a 15-second soundtrack.</strong><br>
+  An Agent Skill that arranges local CC0 stems by the bar and exports a mix with an editable recipe.
 </p>
 
 <p align="center">
-  <img src="docs/specs.svg" width="436" alt="Codex Skill · Node.js 18+ · FFmpeg · 244 audio clips">
+  <img src="docs/specs.svg" width="436" alt="Agent Skill · Node.js 18+ · FFmpeg · 244 audio clips">
 </p>
 
 <p align="center">
@@ -63,32 +63,41 @@ Each piece lasts 15 seconds. Listen for the guitar entrance in Cloud Patterns, t
 
 ## Installation
 
-| Goal | Requirements | Where to start |
+`music-creator` follows the [Agent Skills specification](https://agentskills.io/specification). The agent selects stems and writes a recipe from your image or prompt. Node.js and FFmpeg render it locally. Image input requires a vision-capable agent. To export audio automatically, the agent needs to read local files and run commands.
+
+| Client | Install directory | How to start |
 | --- | --- | --- |
-| Listen | A browser | Play the examples here. To solo instruments or jump to a bar, download the repository and open `examples/qq-games-pads/index.html`. |
-| Replay a recipe | Node.js 18+ and FFmpeg | Download the repository and follow [Replay and edit](#replay-and-edit). |
-| Arrange from a prompt | Codex, Git, Node.js 18+ and FFmpeg | Install the skill below, then type `$music-creator` in a new Codex session. |
+| Codex | `~/.agents/skills/music-creator` | Type `$music-creator` in a new session |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `~/.agents/skills/music-creator` | Check `/skills list`, then describe the track |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/music-creator` | Type `/music-creator` followed by your prompt |
+| Other Agent Skills clients | A `music-creator/` folder in the client’s skills directory | Load the root `SKILL.md` using the client’s skill workflow |
+
+**Install for an agent.** You need Git, Node.js 18+ and FFmpeg. Choose a directory above and keep the whole repository together. Codex and Gemini CLI can share one copy. Existing installations under `~/.codex/skills/` still work.
 
 ```sh
-SKILL="${CODEX_HOME:-$HOME/.codex}/skills/music-creator"
+SKILL="$HOME/.agents/skills/music-creator"
+# For Claude Code only, uncomment the next line.
+# SKILL="$HOME/.claude/skills/music-creator"
 git clone --depth 1 https://github.com/popzier/music-creator.git "$SKILL"
 cd "$SKILL"
 node scripts/pads.cjs
 ```
 
-The last command lists the nine kits and their available parts. MP3 export uses the FFmpeg `libmp3lame` encoder. Tempo or pitch changes require its `rubberband` filter. The repository includes the audio, so recipes can render offline.
+The last command lists the nine kits and their parts. MP3 export uses the FFmpeg `libmp3lame` encoder. Tempo or pitch changes require the `rubberband` filter.
+
+**Command line only.** Download the repository to any directory and follow [Replay and edit](#replay-and-edit). All audio assets are included. You can render existing recipes offline without an AI agent.
 
 ## First track
 
 **Start with an image.** Attach a still and describe the action you want to hear.
 
-> Use $music-creator to score this running scene for 15 seconds. Start at a sprint, drop the bass for the jump, and bring it back on landing. Keep the drums going. No vocals.
+> Use music-creator to score this running scene for 15 seconds. Start at a sprint, drop the bass for the jump, and bring it back on landing. Keep the drums going. No vocals.
 
 **Start with a sentence.** Describe the scene and one change in the music.
 
-> Use $music-creator to make a 15-second backing track for a voiceover about the city at night. Start with electric piano and add soft drums halfway through. Leave room for speech.
+> Use music-creator to make a 15-second backing track for a voiceover about the city at night. Start with electric piano and add soft drums halfway through. Leave room for speech.
 
-Codex selects a kit, assigns instruments to `pads` and uses `scenes` to specify which parts play at each change. The default arrangement uses three or four stems and preserves whole phrases. Try a follow-up such as “Bring the bass back one bar later. Keep the other parts unchanged.”
+The agent selects a kit, assigns instruments to `pads` and uses `scenes` to specify which parts play at each change. The default arrangement uses three or four stems and preserves whole phrases. Try a follow-up such as “Bring the bass back one bar later. Keep the other parts unchanged.”
 
 ## Replay and edit
 
@@ -124,7 +133,7 @@ With Playwright and Google Chrome installed, run `node tests/loops-browser.cjs` 
 
 | Path | Contents |
 | --- | --- |
-| [SKILL.md](SKILL.md) | How Codex interprets images, chooses parts and delivers a mix |
+| [SKILL.md](SKILL.md) | How the agent interprets images, chooses parts and delivers a mix |
 | [references/](references/) | [Eight-channel grid](references/pads.md), [stem index](references/stems.md) and [free timeline](references/arrangement.md) |
 | [assets/cc0-loops/](assets/cc0-loops/) | Audio and catalog. Open the local `index.html` to filter by genre, tempo, key and part. |
 | [examples/](examples/) | Five game scenes, mixes, recipes, solo tracks and the [Standoff recipe](examples/showdown.json) |

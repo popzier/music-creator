@@ -1,6 +1,6 @@
 ---
 name: music-creator
-description: 根据图片或一句话，用本地九套 CC0 分轨按 Launchpad 风格的通道和小节编排短视频、口播和特效配乐。支持保持完整乐句、切换声部、编辑和回放已有配方。
+description: 根据图片或一句话，用本地九套 CC0 分轨按 Launchpad 风格的通道和小节编排短视频、口播和特效配乐。支持保持完整乐句、切换声部、编辑和回放已有配方。 Arrange background music from an image or text prompt using local CC0 stems. Edit or replay recipes and export WAV and MP3.
 ---
 
 # music-creator · 按小节编曲
@@ -16,7 +16,9 @@ description: 根据图片或一句话，用本地九套 CC0 分轨按 Launchpad 
 
 ## 渲染
 
-Node.js 18+ 和 FFmpeg，变速或移调需 rubberband。将 `SKILL` 设为本目录绝对路径。输入配方 JSON 文件或单个 JSON 参数，使用新输出目录。
+需要 Node.js 18+ 和 FFmpeg。变速或移调需要 `rubberband` 滤镜，导出 MP3 需要 `libmp3lame` 编码器。将 `SKILL` 设为当前 `SKILL.md` 所在目录的绝对路径，在用户工作区中选择新的输出目录。输入配方 JSON 文件或单个 JSON 参数。
+
+如果当前助手无法查看图片，请根据用户提供的画面描述编曲。无法执行本地命令时，提供可保存的配方和渲染命令，说明尚未生成音频。无法试听时标明待试听。
 
 ```sh
 node "$SKILL/scripts/render.cjs" ./music/take-01 ./arrangement.json

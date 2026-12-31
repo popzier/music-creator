@@ -9,12 +9,12 @@
 <h1 align="center">music-creator</h1>
 
 <p align="center">
-  <strong>给 Codex 一张图或一句话，编一段 15 秒的配乐。</strong><br>
-  用本地 CC0 分轨按小节编曲，导出音频和可修改的配方。
+  <strong>用一张图或一句话，编一段 15 秒的配乐。</strong><br>
+  这款 Agent Skill 用本地 CC0 分轨按小节编曲，导出音频和可修改的配方。
 </p>
 
 <p align="center">
-  <img src="docs/specs.svg" width="436" alt="Codex Skill · Node.js 18+ · FFmpeg · 244 条音频素材">
+  <img src="docs/specs.svg" width="436" alt="Agent Skill · Node.js 18+ · FFmpeg · 244 条音频素材">
 </p>
 
 <p align="center">
@@ -63,32 +63,41 @@ https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186
 
 ## 安装
 
-| 想做什么 | 需要什么 | 从哪里开始 |
+`music-creator` 采用 [Agent Skills](https://agentskills.io/specification) 格式。助手根据图片或描述选择分轨、编写配方，Node.js 和 FFmpeg 在本地渲染。看图需要助手具备图像理解能力，自动导出需要它能读取素材并执行本地命令。
+
+| 使用方式 | 安装目录 | 如何开始 |
 | --- | --- | --- |
-| 只听成品 | 浏览器 | 在本页直接播放，或下载仓库后打开 `examples/qq-games-pads/index.html`，独听乐器、按小节跳转。 |
-| 复现已有配方 | Node.js 18+、FFmpeg | 下载仓库，按[复现与修改](#复现与修改)运行渲染脚本。 |
-| 根据图片或描述编曲 | Codex、Git、Node.js 18+、FFmpeg | 运行下方命令安装 Skill，在新会话中输入 `$music-creator`。 |
+| Codex | `~/.agents/skills/music-creator` | 在新会话中输入 `$music-creator` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `~/.agents/skills/music-creator` | 用 `/skills list` 确认已识别，再描述配乐需求 |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/music-creator` | 输入 `/music-creator` 和配乐需求 |
+| 其他支持 Agent Skills 的助手 | 客户端的技能目录下的 `music-creator/` | 按客户端的方式加载根目录中的 `SKILL.md` |
+
+**安装到助手**　需要 Git、Node.js 18+ 和 FFmpeg。按上表选择目录，保留完整仓库。Codex 和 Gemini CLI 可共用一份。已安装在 `~/.codex/skills/` 的用户可继续使用原路径。
 
 ```sh
-SKILL="${CODEX_HOME:-$HOME/.codex}/skills/music-creator"
+SKILL="$HOME/.agents/skills/music-creator"
+# 仅安装到 Claude Code 时，改用下一行
+# SKILL="$HOME/.claude/skills/music-creator"
 git clone --depth 1 https://github.com/popzier/music-creator.git "$SKILL"
 cd "$SKILL"
 node scripts/pads.cjs
 ```
 
-最后一行会列出九套素材和各套可用的声部。导出 MP3 需要 FFmpeg 的 `libmp3lame` 编码器，变速或移调需要 `rubberband` 滤镜。仓库已包含音频素材，配方可以离线渲染。
+最后一行列出九套素材及可用声部。导出 MP3 需要 FFmpeg 的 `libmp3lame` 编码器，变速或移调需要 `rubberband` 滤镜。
+
+**只用命令行**　将仓库下载到任意目录，按[复现与修改](#复现与修改)运行脚本，无需安装 AI 助手。仓库内含音频素材，已有配方可以离线渲染。
 
 ## 开始创作
 
-**用图片配乐**　把图片附在消息里，告诉 Codex 画面中最重要的动作。
+**用图片配乐**　把图片附在消息里，告诉助手画面中最重要的动作。
 
-> 用 $music-creator 给这张跑酷图配 15 秒音乐。开头直接冲刺，中间腾空时抽走贝斯，落地时恢复。保留鼓点，不加人声。
+> 用 music-creator 给这张跑酷图配 15 秒音乐。开头直接冲刺，中间腾空时抽走贝斯，落地时恢复。保留鼓点，不加人声。
 
 **用一句话配乐**　写出场景和希望听到的变化。
 
-> 用 $music-creator 为一段夜景口播做 15 秒配乐。先用电钢琴，后半段加入轻鼓，给说话声留出空间。
+> 用 music-creator 为一段夜景口播做 15 秒配乐。先用电钢琴，后半段加入轻鼓，给说话声留出空间。
 
-Codex 先选择一套分轨，再用 `pads` 指定乐器，用 `scenes` 安排各声部在哪一小节进入或退出。默认使用三到四轨，保留完整乐句。拿到第一版后，可以继续说「只让贝斯晚一小节回来，其他声部不动」。
+助手先选择一套分轨，再用 `pads` 指定乐器，用 `scenes` 安排各声部在哪一小节进入或退出。默认使用三到四轨，保留完整乐句。拿到第一版后，可以继续说「只让贝斯晚一小节回来，其他声部不动」。
 
 ## 复现与修改
 
@@ -124,7 +133,7 @@ node tests/loops.cjs --all
 
 | 路径 | 内容 |
 | --- | --- |
-| [SKILL.md](SKILL.md) | Codex 读图、选择声部和交付配乐的流程 |
+| [SKILL.md](SKILL.md) | 助手读图、选择声部和交付配乐的流程 |
 | [references/](references/) | [八通道规则](references/pads.md)、[九套分轨索引](references/stems.md)和[自由时间线](references/arrangement.md) |
 | [assets/cc0-loops/](assets/cc0-loops/) | 音频和素材清单。下载后打开其中的 `index.html`，按风格、速度、调性和声部筛选。 |
 | [examples/](examples/) | 五款游戏的配图、成品、配方和独听分轨，以及[《对峙》配方](examples/showdown.json) |
