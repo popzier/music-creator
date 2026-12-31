@@ -31,14 +31,14 @@
   <sub>点击画面播放，点扬声器图标取消静音。</sub>
 </p>
 
-https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186
+https://github.com/user-attachments/assets/b35bc33e-3a68-4b41-9186-cbe56534ca39
 
 <p align="center">
   <sub>鼓点始终向前。第 5 秒，贝斯让位给铺底，角色腾空。第 10 秒，贝斯回来，角色落地。</sub>
 </p>
 
 <details>
-<summary>查看五张创作参考图</summary>
+<summary>查看五款游戏的参考图</summary>
 
 <p align="center">
   <img src="examples/qq-games-pads/01/reference.png" width="19%" alt="QQ 堂">
@@ -52,14 +52,31 @@ https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186
 
 ## 配乐示例
 
+### 入夜之后
+
+四张夜景照片，各配 15 秒音乐。《地火》的主奏在第 3 秒冲出来，《蓝幕下的灯》则把旋律留给极光最亮的 5 秒。
+
+[下载离线试听页](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/after-dark/after-dark-player.zip) · [查看四首作品和照片出处](examples/after-dark/)
+
+解压后打开 `index.html`，可连听四首。点声部名称单独试听，点色块从对应小节开始播放。
+
+| 点击画面试听 | 画面与编曲 |
+| --- | --- |
+| https://github.com/user-attachments/assets/67b5e149-2749-46ec-90b4-9ef631fcfb37 | **新宿街头 · 《末班电车》**<br>City Dreams · 96 BPM · B 小调<br><br>鼓和电钢琴跟着车流向前。第 5 秒吉他进来，第 10 秒贝斯接替电钢琴。<br><br>[原图](examples/after-dark/01-shinjuku/reference.jpg) · [配方](examples/after-dark/01-shinjuku/recipe.json) |
+| https://github.com/user-attachments/assets/a9369b8d-ba7d-4d21-afe3-1c2dcfe8adec | **摩天轮 · 《倒转一圈》**<br>Krampus · 128 BPM · D 小调<br><br>同一条旋律转两圈。第二圈让贝斯替下打击乐，再撤去贝斯，听鼓点带完最后两小节。<br><br>[原图](examples/after-dark/02-orbit/reference.jpg) · [配方](examples/after-dark/02-orbit/recipe.json) |
+| https://github.com/user-attachments/assets/5f4256e9-5a91-4d10-b1cd-bdbe82263830 | **基拉韦厄火山 · 《地火》**<br>Menace · 80 BPM · F 小调<br><br>鼓和低音先走一小节。第 3 秒主奏随熔岩喷起，第 12 秒退去，留下地面的震动。<br><br>[原图](examples/after-dark/03-lava/reference.jpg) · [配方](examples/after-dark/03-lava/recipe.json) |
+| https://github.com/user-attachments/assets/2b4a0ca8-0e8a-4a17-ad96-bef46133e6b1 | **雪地极光 · 《蓝幕下的灯》**<br>Oneness · 96 BPM · D 小调<br><br>和弦的回声衬着雪地。合成器只在中间 5 秒亮起，整首没有鼓。<br><br>[原图](examples/after-dark/04-kirkenes/reference.jpg) · [配方](examples/after-dark/04-kirkenes/recipe.json) |
+
+### 游戏画面
+
 每首 15 秒。试着在《云纹小调》里听吉他什么时候进来，再听《隔阵应答》里吉他怎样接过竖琴的乐句。
 
 | 点击画面试听 | 画面与编曲 |
 | --- | --- |
-| https://github.com/user-attachments/assets/e6b11d59-96a5-4402-b324-3806009ecd9b | **QQ 堂 · 《方格跳步》**<br>112 BPM · D# 大调<br><br>鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 |
-| https://github.com/user-attachments/assets/bc27a378-2219-4972-bbf8-09881af95322 | **QQ 幻想 · 《云纹小调》**<br>128 BPM · G 大调<br><br>画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 |
-| https://github.com/user-attachments/assets/fde6a898-add2-4a0e-a4f1-23083a3e9018 | **QQ 三国 · 《隔阵应答》**<br>128 BPM · G 小调<br><br>两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 |
-| https://github.com/user-attachments/assets/5a6b7f33-cd92-493a-a4d6-10c8acd0fb20 | **英雄联盟 · 《对峙》**<br>128 BPM · D 小调<br><br>低音贯穿全曲。第 5 小节抽走琶音，改用轻打击，两个小节后琶音回归。 |
+| https://github.com/user-attachments/assets/74e1c3a5-b85d-4c40-8d79-5c0bb94c3892 | **QQ 堂 · 《方格跳步》**<br>112 BPM · D# 大调<br><br>鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 |
+| https://github.com/user-attachments/assets/3a10f066-37ea-45c9-bfe3-230afc5e5bc1 | **QQ 幻想 · 《云纹小调》**<br>128 BPM · G 大调<br><br>画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 |
+| https://github.com/user-attachments/assets/645dd7a2-f585-40aa-8158-aa973b4214f7 | **QQ 三国 · 《隔阵应答》**<br>128 BPM · G 小调<br><br>两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 |
+| https://github.com/user-attachments/assets/05d033de-d3f1-4039-aae9-d4f4f1fe293e | **英雄联盟 · 《对峙》**<br>128 BPM · D 小调<br><br>低音贯穿全曲。第 5 小节抽走琶音，改用轻打击，两个小节后琶音回归。 |
 
 ## 安装
 
@@ -136,7 +153,7 @@ node tests/loops.cjs --all
 | [SKILL.md](SKILL.md) | 助手读图、选择声部和交付配乐的流程 |
 | [references/](references/) | [八通道规则](references/pads.md)、[九套分轨索引](references/stems.md)和[自由时间线](references/arrangement.md) |
 | [assets/cc0-loops/](assets/cc0-loops/) | 音频和素材清单。下载后打开其中的 `index.html`，按风格、速度、调性和声部筛选。 |
-| [examples/](examples/) | 五款游戏的配图、成品、配方和独听分轨，以及[《对峙》配方](examples/showdown.json) |
+| [examples/](examples/) | [四张夜景照片](examples/after-dark/)与[五款游戏](examples/qq-games-pads/)的配图、配乐、分轨试听页和配方，包括[《对峙》配方](examples/showdown.json) |
 | [scripts/](scripts/) · [tests/](tests/) | 编曲、渲染和自动化测试 |
 
 ## 参与贡献
@@ -147,4 +164,4 @@ node tests/loops.cjs --all
 
 - **默认素材**　[deadrobotmusic 在 Freesound 发布的九套素材](assets/cc0-loops/licenses/Freesound.md)包含 73 条分轨及备选轨。编曲使用独立分轨，作者混音仅供试听。
 - **补充素材**　兼容模式提供 171 条来自 sample.cloud 的 Loop，覆盖 Lo-Fi、UK Garage、Afrobeats 和 Trap。发布方标注为 AI 生成。
-- **许可范围**　[素材清单](assets/cc0-loops/catalog.csv)记录来源和 SHA-256。[CC0 说明](assets/cc0-loops/licenses/来源与授权.md)适用于对应音频素材。游戏图片版权归各自权利人所有，出处见[示例说明](examples/qq-games-pads/README.md#素材出处)。仓库不含 Launchpad 官方音频。
+- **许可范围**　[素材清单](assets/cc0-loops/catalog.csv)记录来源和 SHA-256。[CC0 说明](assets/cc0-loops/licenses/来源与授权.md)适用于对应音频素材。夜景照片的作者和许可见[照片出处](examples/after-dark/#照片出处)。游戏图片版权归各自权利人所有，出处见[示例说明](examples/qq-games-pads/README.md#素材出处)。仓库不含 Launchpad 官方音频。

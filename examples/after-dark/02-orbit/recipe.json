@@ -1,0 +1,59 @@
+{
+  "engine": "cc0-loops",
+  "text": "从轮轴仰望，一束束彩灯转过头顶。用同一条旋律绕两圈，先加鼓，再用贝斯替下打击乐，最后撤掉贝斯，让鼓点带完这一圈。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 128,
+  "key": "Dm",
+  "kit": "krampus",
+  "pads": {
+    "drums": {
+      "id": "fs-699089",
+      "db": -5
+    },
+    "percussion": {
+      "id": "fs-699092",
+      "db": -12
+    },
+    "bass": {
+      "id": "fs-699088",
+      "db": -8
+    },
+    "lead": {
+      "id": "fs-699094",
+      "db": -1
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "percussion",
+        "lead"
+      ]
+    },
+    {
+      "bar": 3,
+      "on": [
+        "drums",
+        "percussion",
+        "lead"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    },
+    {
+      "bar": 7,
+      "on": [
+        "drums",
+        "lead"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "engine": "cc0-loops",
+  "text": "雪地木屋静止，蓝色极光在树梢之上慢慢铺开。和弦的回声贯穿全曲，合成器旋律只在中间 5 秒浮现，整段不加鼓。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 96,
+  "key": "Dm",
+  "kit": "oneness",
+  "pads": {
+    "bass": {
+      "id": "fs-699113",
+      "db": -7
+    },
+    "chords": {
+      "id": "fs-699117",
+      "db": 0
+    },
+    "lead": {
+      "id": "fs-699118",
+      "db": -7
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "bass",
+        "chords"
+      ]
+    },
+    {
+      "bar": 3,
+      "on": [
+        "bass",
+        "chords",
+        "lead"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "bass",
+        "chords"
+      ]
+    }
+  ]
+}

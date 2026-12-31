@@ -1,0 +1,52 @@
+{
+  "engine": "cc0-loops",
+  "text": "高架下的车流稳稳向前，电钢琴和鼓保持步速。列车横穿霓虹时，吉他在第 5 秒进入，最后 5 秒让贝斯接替电钢琴。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 96,
+  "key": "Bm",
+  "kit": "city-dreams",
+  "pads": {
+    "drums": {
+      "id": "fs-699038",
+      "db": -5
+    },
+    "bass": {
+      "id": "fs-699036",
+      "db": -3
+    },
+    "chords": {
+      "id": "fs-699039",
+      "db": 0
+    },
+    "lead": {
+      "id": "fs-699041",
+      "db": -1
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "drums",
+        "chords"
+      ]
+    },
+    {
+      "bar": 3,
+      "on": [
+        "drums",
+        "chords",
+        "lead"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    }
+  ]
+}

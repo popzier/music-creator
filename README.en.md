@@ -31,14 +31,14 @@
   <sub>Click to play, then use the speaker icon to unmute.</sub>
 </p>
 
-https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186
+https://github.com/user-attachments/assets/b35bc33e-3a68-4b41-9186-cbe56534ca39
 
 <p align="center">
   <sub>The drums keep running. At 0:05 a pad replaces the bass for the jump. At 0:10 the bass returns for the landing.</sub>
 </p>
 
 <details>
-<summary>View all five reference images</summary>
+<summary>View all five game images</summary>
 
 <p align="center">
   <img src="examples/qq-games-pads/01/reference.png" width="19%" alt="QQ Tang">
@@ -52,14 +52,31 @@ https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186
 
 ## Examples
 
+### After Dark
+
+Four night photographs, each scored for 15 seconds. Compare the sudden lead in Fire Below with the brief shimmer of synth in A Light Below the Blue.
+
+[Download the offline player](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/after-dark/after-dark-player.zip) · [Browse the four tracks and photo credits](examples/after-dark/)
+
+Unzip and open `index.html` to play all four tracks. Select an instrument to hear it on its own or a colored cell to jump to that bar.
+
+| Play in place | What to listen for |
+| --- | --- |
+| https://github.com/user-attachments/assets/67b5e149-2749-46ec-90b4-9ef631fcfb37 | **Shinjuku · Last Train**<br>City Dreams · 96 BPM · B minor<br><br>Drums and electric piano follow the traffic. Guitar enters at 0:05 and bass takes over from the piano at 0:10.<br><br>[Photo](examples/after-dark/01-shinjuku/reference.jpg) · [Recipe](examples/after-dark/01-shinjuku/recipe.json) |
+| https://github.com/user-attachments/assets/a9369b8d-ba7d-4d21-afe3-1c2dcfe8adec | **Ferris Wheel · One Turn Back**<br>Krampus · 128 BPM · D minor<br><br>The melody turns twice. Bass replaces percussion on the second turn, then drops out for the final two bars.<br><br>[Photo](examples/after-dark/02-orbit/reference.jpg) · [Recipe](examples/after-dark/02-orbit/recipe.json) |
+| https://github.com/user-attachments/assets/5f4256e9-5a91-4d10-b1cd-bdbe82263830 | **Kīlauea · Fire Below**<br>Menace · 80 BPM · F minor<br><br>Drums and bass rumble for one bar. The lead erupts at 0:03 and falls away at 0:12.<br><br>[Photo](examples/after-dark/03-lava/reference.jpg) · [Recipe](examples/after-dark/03-lava/recipe.json) |
+| https://github.com/user-attachments/assets/2b4a0ca8-0e8a-4a17-ad96-bef46133e6b1 | **Aurora · A Light Below the Blue**<br>Oneness · 96 BPM · D minor<br><br>Chords echo over the snow. The synth traces the aurora for just the middle five seconds. There are no drums.<br><br>[Photo](examples/after-dark/04-kirkenes/reference.jpg) · [Recipe](examples/after-dark/04-kirkenes/recipe.json) |
+
+### Game scenes
+
 Each piece lasts 15 seconds. Listen for the guitar entrance in Cloud Patterns, then hear how the guitar picks up the harp’s phrase in Across the Lines.
 
 | Play in place | What to listen for |
 | --- | --- |
-| https://github.com/user-attachments/assets/e6b11d59-96a5-4402-b324-3806009ecd9b | **QQ Tang · Grid Hop**<br>112 BPM · D# major<br><br>Drums and piano start alone. A sliding lead and bass enter together in bar 2 as the character hops between tiles. |
-| https://github.com/user-attachments/assets/bc27a378-2219-4972-bbf8-09881af95322 | **QQ Fantasy · Cloud Patterns**<br>128 BPM · G major<br><br>Solo piano leaves space in the frame. Guitar enters in bar 3. There are no drums. |
-| https://github.com/user-attachments/assets/fde6a898-add2-4a0e-a4f1-23083a3e9018 | **QQ Three Kingdoms · Across the Lines**<br>128 BPM · G minor<br><br>Harp and guitar trade phrases over a steady drum pattern as two warriors face off. |
-| https://github.com/user-attachments/assets/5a6b7f33-cd92-493a-a4d6-10c8acd0fb20 | **League of Legends · Standoff**<br>128 BPM · D minor<br><br>The bass holds steady as light percussion replaces the arpeggio in bar 5. The arpeggio returns two bars later. |
+| https://github.com/user-attachments/assets/74e1c3a5-b85d-4c40-8d79-5c0bb94c3892 | **QQ Tang · Grid Hop**<br>112 BPM · D# major<br><br>Drums and piano start alone. A sliding lead and bass enter together in bar 2 as the character hops between tiles. |
+| https://github.com/user-attachments/assets/3a10f066-37ea-45c9-bfe3-230afc5e5bc1 | **QQ Fantasy · Cloud Patterns**<br>128 BPM · G major<br><br>Solo piano leaves space in the frame. Guitar enters in bar 3. There are no drums. |
+| https://github.com/user-attachments/assets/645dd7a2-f585-40aa-8158-aa973b4214f7 | **QQ Three Kingdoms · Across the Lines**<br>128 BPM · G minor<br><br>Harp and guitar trade phrases over a steady drum pattern as two warriors face off. |
+| https://github.com/user-attachments/assets/05d033de-d3f1-4039-aae9-d4f4f1fe293e | **League of Legends · Standoff**<br>128 BPM · D minor<br><br>The bass holds steady as light percussion replaces the arpeggio in bar 5. The arpeggio returns two bars later. |
 
 ## Installation
 
@@ -136,7 +153,7 @@ With Playwright and Google Chrome installed, run `node tests/loops-browser.cjs` 
 | [SKILL.md](SKILL.md) | How the agent interprets images, chooses parts and delivers a mix |
 | [references/](references/) | [Eight-channel grid](references/pads.md), [stem index](references/stems.md) and [free timeline](references/arrangement.md) |
 | [assets/cc0-loops/](assets/cc0-loops/) | Audio and catalog. Open the local `index.html` to filter by genre, tempo, key and part. |
-| [examples/](examples/) | Five game scenes, mixes, recipes, solo tracks and the [Standoff recipe](examples/showdown.json) |
+| [examples/](examples/) | [Four night photographs](examples/after-dark/) and [five game scenes](examples/qq-games-pads/), with mixes, interactive players and recipes, including the [Standoff recipe](examples/showdown.json) |
 | [scripts/](scripts/) · [tests/](tests/) | Arrangement, rendering and automated checks |
 
 ## Contributing
@@ -147,4 +164,4 @@ Share suggestions or report a bug in [Issues](https://github.com/popzier/music-c
 
 - **Default kits.** [Nine Freesound kits by deadrobotmusic](assets/cc0-loops/licenses/Freesound.md) provide 73 stems including alternate takes. The arranger uses individual stems. The creator’s mixes are for reference.
 - **Additional loops.** Compatibility mode includes 171 loops from sample.cloud across lo-fi, UK garage, Afrobeats and trap. The publisher labels these as AI-generated.
-- **License scope.** The [catalog](assets/cc0-loops/catalog.csv) lists sources and SHA-256 checksums. The [CC0 designation](assets/cc0-loops/licenses/来源与授权.md) applies to the corresponding audio assets. Game images belong to their respective rights holders. See [image credits](examples/qq-games-pads/README.md#素材出处). The repository contains no official Launchpad audio.
+- **License scope.** The [catalog](assets/cc0-loops/catalog.csv) lists sources and SHA-256 checksums. The [CC0 designation](assets/cc0-loops/licenses/来源与授权.md) applies to the corresponding audio assets. See the [photo credits](examples/after-dark/#照片出处) for the night photographs and their licenses. Game images belong to their respective rights holders. See [image credits](examples/qq-games-pads/README.md#素材出处). The repository contains no official Launchpad audio.

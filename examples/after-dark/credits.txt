@@ -1,0 +1,28 @@
+入夜之后   /   AFTER DARK
+音乐使用 music-creator 的 CC0 独立分轨编排，每段 15 秒。
+打开 index.html 可离线试听。每首的 recipe.json 可交给 music-creator 重新渲染，sources.json 记录所用分轨。
+音频分轨作者 deadrobotmusic，CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+01-shinjuku   末班电车   /   City Dreams   /   Bm   /   96 BPM
+高架下的车流稳稳向前，电钢琴和鼓保持步速。列车横穿霓虹时，吉他在第 5 秒进入，最后 5 秒让贝斯接替电钢琴。
+照片   lumoplank · CC0 1.0   https://commons.wikimedia.org/wiki/File:Shinjuku_-_Shinjuku255.jpg
+分轨   City Dreams Drums / City Dreams Bass / City Dreams Epiano / City Dreams Guitar
+https://freesound.org/people/deadrobotmusic/packs/39036/
+
+02-orbit   倒转一圈   /   Krampus   /   Dm   /   128 BPM
+从轮轴仰望，一束束彩灯转过头顶。用同一条旋律绕两圈，先加鼓，再用贝斯替下打击乐，最后撤掉贝斯，让鼓点带完这一圈。
+照片   Marmare37 · CC0 1.0   https://commons.wikimedia.org/wiki/File:Ferris_Wheel_at_Night.jpg
+分轨   Krampus Drums / Krampus Percussion / Krampus Bass / Krampus Spooky Melody
+https://freesound.org/people/deadrobotmusic/packs/39041/
+
+03-lava   地火   /   Menace   /   Fm   /   80 BPM
+两股熔岩从暗坡上喷起。先听一小节低音和鼓，主奏在第 3 秒冲上来，最后一小节撤去主奏，只留下地面的震动。
+照片   M. Patrick / USGS · Public Domain   https://www.usgs.gov/media/images/february-15-2026-kilauea-night-time-lava-fountains-during-episode-42
+分轨   Menace Drums / Menace Bass / Menace Lead
+https://freesound.org/people/deadrobotmusic/packs/39042/
+
+04-kirkenes   蓝幕下的灯   /   Oneness   /   Dm   /   96 BPM
+雪地木屋静止，蓝色极光在树梢之上慢慢铺开。和弦的回声贯穿全曲，合成器旋律只在中间 5 秒浮现，整段不加鼓。
+照片   Stefan Stefancik · CC0 1.0   https://commons.wikimedia.org/wiki/File:Aurora_Borealis_over_Kirkenes,_Norway.jpg
+分轨   Oneness Spooky Bass / Oneness Spooky Stab / Oneness Spooky Synth
+https://freesound.org/people/deadrobotmusic/packs/39044/

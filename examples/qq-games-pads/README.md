@@ -4,11 +4,13 @@
 
 | 点击画面试听 | 画面与编曲 |
 | --- | --- |
-| https://github.com/user-attachments/assets/e6b11d59-96a5-4402-b324-3806009ecd9b | **QQ 堂** · 《方格跳步》<br>112 BPM · D#<br><br>鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 |
-| https://github.com/user-attachments/assets/bc27a378-2219-4972-bbf8-09881af95322 | **QQ 幻想** · 《云纹小调》<br>128 BPM · G<br><br>画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 |
-| https://github.com/user-attachments/assets/fde6a898-add2-4a0e-a4f1-23083a3e9018 | **QQ 三国** · 《隔阵应答》<br>128 BPM · Gm<br><br>两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 |
-| https://github.com/user-attachments/assets/5a6b7f33-cd92-493a-a4d6-10c8acd0fb20 | **英雄联盟** · 《对峙》<br>128 BPM · Dm<br><br>低音贯穿对峙场面。第 5 小节抽走琶音，留出两小节轻打击。 |
-| https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186 | **天天酷跑** · 《腾空》<br>96 BPM · C<br><br>第 5 秒抽走贝斯表现腾空，第 10 秒贝斯回归表现落地。 |
+| https://github.com/user-attachments/assets/74e1c3a5-b85d-4c40-8d79-5c0bb94c3892 | **QQ 堂** · 《方格跳步》<br>112 BPM · D#<br><br>鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 |
+| https://github.com/user-attachments/assets/3a10f066-37ea-45c9-bfe3-230afc5e5bc1 | **QQ 幻想** · 《云纹小调》<br>128 BPM · G<br><br>画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 |
+| https://github.com/user-attachments/assets/645dd7a2-f585-40aa-8158-aa973b4214f7 | **QQ 三国** · 《隔阵应答》<br>128 BPM · Gm<br><br>两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 |
+| https://github.com/user-attachments/assets/05d033de-d3f1-4039-aae9-d4f4f1fe293e | **英雄联盟** · 《对峙》<br>128 BPM · Dm<br><br>低音贯穿对峙场面。第 5 小节抽走琶音，留出两小节轻打击。 |
+| https://github.com/user-attachments/assets/b35bc33e-3a68-4b41-9186-cbe56534ca39 | **天天酷跑** · 《腾空》<br>96 BPM · C<br><br>第 5 秒抽走贝斯表现腾空，第 10 秒贝斯回归表现落地。 |
+
+每个示例的 `take/preview.mp4` 与[《入夜之后》](../after-dark/)采用相同规格，均为 1280 × 720（16:9）、15 fps、15 秒，配有 44.1 kHz 双声道 AAC 音频。
 
 ## 动手复现《腾空》
 

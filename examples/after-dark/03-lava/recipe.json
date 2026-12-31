@@ -1,0 +1,47 @@
+{
+  "engine": "cc0-loops",
+  "text": "两股熔岩从暗坡上喷起。先听一小节低音和鼓，主奏在第 3 秒冲上来，最后一小节撤去主奏，只留下地面的震动。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 80,
+  "key": "Fm",
+  "kit": "menace",
+  "pads": {
+    "drums": {
+      "id": "fs-699097",
+      "db": -3
+    },
+    "bass": {
+      "id": "fs-699096",
+      "db": 0
+    },
+    "lead": {
+      "id": "fs-699102",
+      "db": -2
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "drums",
+        "bass"
+      ]
+    },
+    {
+      "bar": 2,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "drums",
+        "bass"
+      ]
+    }
+  ]
+}
