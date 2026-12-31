@@ -1,0 +1,52 @@
+{
+  "engine": "cc0-loops",
+  "text": "画面留白多，整段不放鼓。钢琴先独奏，吉他从第三小节接入，后半段用两小节长音托住吉他，再回钢琴。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 128,
+  "key": "G",
+  "kit": "in-the-clouds",
+  "pads": {
+    "chords": {
+      "id": "fs-699057",
+      "db": -2
+    },
+    "lead": {
+      "id": "fs-699064",
+      "db": -5
+    },
+    "texture": {
+      "id": "fs-699065",
+      "db": -8
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "chords"
+      ]
+    },
+    {
+      "bar": 3,
+      "on": [
+        "chords",
+        "lead"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "lead",
+        "texture"
+      ]
+    },
+    {
+      "bar": 7,
+      "on": [
+        "chords",
+        "lead"
+      ]
+    }
+  ]
+}

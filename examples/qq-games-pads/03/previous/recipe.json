@@ -1,0 +1,975 @@
+{
+  "engine": "cc0-loops",
+  "text": "《刀尖之间》｜左边红甲黑髯、右边绿袍束发，两柄大刀斜指中央，身后是持戟巨像。小兵挤在木桩前，火球从云间斜穿。低号和急拨由左发问，右边以亮竖琴和跳音还击。两刀之间露出一片蓝天，合击前撤掉鼓和低音。再入时把两侧短句叠到一起，收在同一个重拍。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 128,
+  "key": "Fm",
+  "layers": {
+    "main": {
+      "engine": "cc0-loops",
+      "text": "《刀尖之间》｜左边红甲黑髯、右边绿袍束发，两柄大刀斜指中央，身后是持戟巨像。小兵挤在木桩前，火球从云间斜穿。低号和急拨由左发问，右边以亮竖琴和跳音还击。两刀之间露出一片蓝天，合击前撤掉鼓和低音。再入时把两侧短句叠到一起，收在同一个重拍。",
+      "mode": "video",
+      "seconds": 15,
+      "bpm": 128,
+      "key": "Fm",
+      "arrangement": [
+        {
+          "id": "fs-699111",
+          "at": 0,
+          "from": 0,
+          "beats": 1.9,
+          "db": 4,
+          "pan": -0.5,
+          "fadeIn": 0.002,
+          "fadeOut": 0.085
+        },
+        {
+          "id": "fs-699076",
+          "at": 0,
+          "from": 0,
+          "beats": 1.6,
+          "db": 2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.13
+        },
+        {
+          "id": "fs-699089",
+          "at": 0,
+          "from": 0,
+          "beats": 3.8,
+          "db": -1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699073",
+          "at": 1.92,
+          "from": 0.04,
+          "beats": 2.04,
+          "db": 5,
+          "pan": 0.49,
+          "fadeIn": 0.028,
+          "fadeOut": 0.095
+        },
+        {
+          "id": "fs-699076",
+          "at": 2,
+          "from": 5,
+          "beats": 1.67,
+          "db": 1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.135
+        },
+        {
+          "id": "fs-699094",
+          "at": 2,
+          "from": 8,
+          "beats": 1.98,
+          "db": -2,
+          "pan": 0.4,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699111",
+          "at": 4,
+          "from": 4,
+          "beats": 2.45,
+          "db": 4,
+          "pan": -0.44,
+          "fadeIn": 0.002,
+          "fadeOut": 0.09
+        },
+        {
+          "id": "fs-699076",
+          "at": 4,
+          "from": 8,
+          "beats": 1.9,
+          "db": 2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.09
+        },
+        {
+          "id": "fs-699089",
+          "at": 4,
+          "from": 12,
+          "beats": 3.5,
+          "db": -1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699067",
+          "at": 4,
+          "from": 4,
+          "beats": 3.86,
+          "db": -11,
+          "pan": 0.14,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699073",
+          "at": 5.95,
+          "from": 8,
+          "beats": 1.93,
+          "db": 4,
+          "pan": 0.44,
+          "fadeIn": 0.025,
+          "fadeOut": 0.09
+        },
+        {
+          "id": "fs-699094",
+          "at": 6,
+          "from": 0,
+          "beats": 1.98,
+          "db": -6,
+          "pan": 0.34,
+          "fadeIn": 0.002,
+          "fadeOut": 0.045
+        },
+        {
+          "id": "fs-699076",
+          "at": 6,
+          "from": 11,
+          "beats": 1.52,
+          "db": 2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.1
+        },
+        {
+          "id": "fs-699111",
+          "at": 8,
+          "from": 8,
+          "beats": 6.45,
+          "db": 4,
+          "pan": -0.16,
+          "fadeIn": 0.002,
+          "fadeOut": 0.14
+        },
+        {
+          "id": "fs-699076",
+          "at": 8,
+          "from": 16,
+          "beats": 3.65,
+          "db": 3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.16
+        },
+        {
+          "id": "fs-699073",
+          "at": 8,
+          "from": 16,
+          "beats": 3.9,
+          "db": 1,
+          "pan": 0.28,
+          "fadeIn": 0.015,
+          "fadeOut": 0.14
+        },
+        {
+          "id": "fs-699058",
+          "at": 8,
+          "from": 24,
+          "beats": 6.5,
+          "db": -3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699067",
+          "at": 8,
+          "from": 8,
+          "beats": 5.9,
+          "db": -10,
+          "pan": -0.16,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699076",
+          "at": 12,
+          "from": 24,
+          "beats": 2.4,
+          "db": 2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.1
+        },
+        {
+          "id": "fs-699073",
+          "at": 12,
+          "from": 8,
+          "beats": 1.9,
+          "db": 2,
+          "pan": 0.25,
+          "fadeIn": 0.015,
+          "fadeOut": 0.1
+        },
+        {
+          "id": "fs-699110",
+          "at": 12,
+          "from": 12,
+          "beats": 3.88,
+          "db": -2.5,
+          "pan": 0.15,
+          "fadeIn": 0.23,
+          "fadeOut": 0.08
+        },
+        {
+          "id": "fs-699090",
+          "at": 13.05,
+          "from": 2.05,
+          "beats": 1.21,
+          "db": -14,
+          "pan": -0.43,
+          "fadeIn": 0.06,
+          "fadeOut": 0.13
+        },
+        {
+          "id": "fs-699094",
+          "at": 14,
+          "from": 8,
+          "beats": 1.58,
+          "db": 2,
+          "pan": -0.18,
+          "fadeIn": 0.002,
+          "fadeOut": 0.06
+        },
+        {
+          "id": "fs-699108",
+          "at": 15.13,
+          "from": 15.13,
+          "beats": 0.69,
+          "db": -15,
+          "pan": 0,
+          "fadeIn": 0.08,
+          "fadeOut": 0.045
+        },
+        {
+          "id": "fs-699111",
+          "at": 16,
+          "from": 0,
+          "beats": 7.95,
+          "db": 4,
+          "pan": -0.23,
+          "fadeIn": 0.002,
+          "fadeOut": 0.09
+        },
+        {
+          "id": "fs-699076",
+          "at": 16,
+          "from": 0,
+          "beats": 2.75,
+          "db": 3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.11
+        },
+        {
+          "id": "fs-699073",
+          "at": 16,
+          "from": 0,
+          "beats": 3.95,
+          "db": 2,
+          "pan": 0.34,
+          "fadeIn": 0.01,
+          "fadeOut": 0.12
+        },
+        {
+          "id": "fs-699089",
+          "at": 16,
+          "from": 8,
+          "beats": 8,
+          "db": 1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699067",
+          "at": 16,
+          "from": 16,
+          "beats": 7.95,
+          "db": -10,
+          "pan": 0.1,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699108",
+          "at": 16,
+          "from": 0,
+          "beats": 0.68,
+          "db": -8,
+          "pan": -0.23,
+          "fadeIn": 0.002,
+          "fadeOut": 0.07
+        },
+        {
+          "id": "fs-699094",
+          "at": 18,
+          "from": 8,
+          "beats": 1.97,
+          "db": -0.5,
+          "pan": 0.48,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699076",
+          "at": 19,
+          "from": 5,
+          "beats": 1,
+          "db": 2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.07
+        },
+        {
+          "id": "fs-699076",
+          "at": 20,
+          "from": 8,
+          "beats": 3.85,
+          "db": 3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.15
+        },
+        {
+          "id": "fs-699073",
+          "at": 20,
+          "from": 8,
+          "beats": 3.8,
+          "db": 1,
+          "pan": 0.24,
+          "fadeIn": 0.014,
+          "fadeOut": 0.12
+        },
+        {
+          "id": "fs-699094",
+          "at": 20,
+          "from": 4,
+          "beats": 4,
+          "db": -5,
+          "pan": 0.28,
+          "fadeIn": 0.01,
+          "fadeOut": 0.13
+        },
+        {
+          "id": "fs-699090",
+          "at": 22.13,
+          "from": 9.13,
+          "beats": 2.14,
+          "db": -15,
+          "pan": 0.4,
+          "fadeIn": 0.07,
+          "fadeOut": 0.15
+        },
+        {
+          "id": "fs-699076",
+          "at": 24,
+          "from": 16,
+          "beats": 1.91,
+          "db": 3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.13
+        },
+        {
+          "id": "fs-699111",
+          "at": 24,
+          "from": 8,
+          "beats": 4.5,
+          "db": 4,
+          "pan": -0.12,
+          "fadeIn": 0.002,
+          "fadeOut": 0.07
+        },
+        {
+          "id": "fs-699094",
+          "at": 24,
+          "from": 12,
+          "beats": 3.96,
+          "db": -5,
+          "pan": 0.25,
+          "fadeIn": 0.012,
+          "fadeOut": 0.09
+        },
+        {
+          "id": "fs-699058",
+          "at": 24,
+          "from": 24,
+          "beats": 4.9,
+          "db": -3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699067",
+          "at": 24,
+          "from": 20,
+          "beats": 4.4,
+          "db": -9,
+          "pan": 0.2,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699076",
+          "at": 26,
+          "from": 24,
+          "beats": 2.54,
+          "db": 3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.1
+        },
+        {
+          "id": "fs-699073",
+          "at": 26,
+          "from": 8,
+          "beats": 1.94,
+          "db": 1,
+          "pan": 0.27,
+          "fadeIn": 0.024,
+          "fadeOut": 0.1
+        },
+        {
+          "id": "fs-699073",
+          "at": 28,
+          "from": 8.63,
+          "beats": 1.15,
+          "db": 4,
+          "pan": 0.25,
+          "fadeIn": 0.014,
+          "fadeOut": 0.12
+        },
+        {
+          "id": "fs-699108",
+          "at": 28.05,
+          "from": 14.25,
+          "beats": 1.62,
+          "db": -11,
+          "pan": -0.07,
+          "fadeIn": 0.1,
+          "fadeOut": 0.04
+        },
+        {
+          "id": "fs-699089",
+          "at": 30,
+          "from": 0,
+          "beats": 1.2,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699076",
+          "at": 30,
+          "from": 0,
+          "beats": 2,
+          "db": 5,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.46
+        },
+        {
+          "id": "fs-699073",
+          "at": 30,
+          "from": 0,
+          "beats": 2,
+          "db": 5,
+          "pan": 0.1,
+          "fadeIn": 0.002,
+          "fadeOut": 0.6
+        },
+        {
+          "id": "fs-699111",
+          "at": 30,
+          "from": 0,
+          "beats": 0.82,
+          "db": 4,
+          "pan": -0.12,
+          "fadeIn": 0.002,
+          "fadeOut": 0.27
+        },
+        {
+          "id": "fs-699110",
+          "at": 30,
+          "from": 10,
+          "beats": 2,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.006,
+          "fadeOut": 0.77
+        }
+      ]
+    },
+    "accents": {
+      "engine": "cc0-loops",
+      "text": "木点给小兵的脚步，短金属响点出刀锋，三拍与主层四拍同长。",
+      "mode": "video",
+      "seconds": 15,
+      "bpm": 96,
+      "key": "Fm",
+      "arrangement": [
+        {
+          "id": "fs-699043",
+          "at": 0,
+          "from": 0.48,
+          "beats": 0.5249999999999999,
+          "db": -4,
+          "pan": -0.46,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699084",
+          "at": 0.5025000000000001,
+          "from": 0,
+          "beats": 0.9975,
+          "db": -2,
+          "pan": -0.23,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 1.125,
+          "from": 0,
+          "beats": 0.3525,
+          "db": -2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699043",
+          "at": 1.5,
+          "from": 1.48,
+          "beats": 0.54,
+          "db": -4,
+          "pan": 0.51,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 1.875,
+          "from": 0,
+          "beats": 0.3675,
+          "db": -3,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699084",
+          "at": 2.0025,
+          "from": 1,
+          "beats": 0.9975,
+          "db": -2,
+          "pan": 0.22,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699103",
+          "at": 3,
+          "from": 0,
+          "beats": 3,
+          "db": -4,
+          "pan": 0.18,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 3.375,
+          "from": 0,
+          "beats": 0.3375,
+          "db": -1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 5.0625,
+          "from": 0,
+          "beats": 0.375,
+          "db": -1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699053",
+          "at": 5.25,
+          "from": 1.25,
+          "beats": 0.75,
+          "db": -2,
+          "pan": -0.25,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699084",
+          "at": 6,
+          "from": 0,
+          "beats": 3,
+          "db": 0,
+          "pan": -0.36,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 6.5625,
+          "from": 0,
+          "beats": 0.375,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 7.125,
+          "from": 0,
+          "beats": 0.375,
+          "db": -2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 7.5,
+          "from": 1,
+          "beats": 0.5249999999999999,
+          "db": -0.5,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699084",
+          "at": 9,
+          "from": 4,
+          "beats": 1.5,
+          "db": 0,
+          "pan": 0.28,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699053",
+          "at": 9,
+          "from": 0,
+          "beats": 1.5,
+          "db": -4,
+          "pan": 0.19,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 9.5625,
+          "from": 0,
+          "beats": 0.375,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 10.125,
+          "from": 0,
+          "beats": 0.36,
+          "db": -2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 10.5,
+          "from": 1,
+          "beats": 0.48,
+          "db": 1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699043",
+          "at": 10.875,
+          "from": 1.48,
+          "beats": 0.51,
+          "db": -5,
+          "pan": 0.56,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699043",
+          "at": 12,
+          "from": 0.48,
+          "beats": 0.5249999999999999,
+          "db": -2,
+          "pan": 0.12,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699084",
+          "at": 12,
+          "from": 0,
+          "beats": 3,
+          "db": 0,
+          "pan": -0.3,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 12.75,
+          "from": 0,
+          "beats": 0.3375,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 13.125,
+          "from": 1,
+          "beats": 0.48750000000000004,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 14.0625,
+          "from": 0,
+          "beats": 0.33,
+          "db": -2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 14.625,
+          "from": 1,
+          "beats": 0.375,
+          "db": -2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699084",
+          "at": 15,
+          "from": 4,
+          "beats": 3,
+          "db": 0,
+          "pan": 0.2,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699103",
+          "at": 15,
+          "from": 4,
+          "beats": 3,
+          "db": -4,
+          "pan": -0.3,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 15.375,
+          "from": 0,
+          "beats": 0.3375,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 16.125,
+          "from": 1,
+          "beats": 0.48750000000000004,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 17.0625,
+          "from": 0,
+          "beats": 0.36,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 17.625,
+          "from": 1,
+          "beats": 0.375,
+          "db": -2,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699053",
+          "at": 18,
+          "from": 0,
+          "beats": 3,
+          "db": -3,
+          "pan": 0.26,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699084",
+          "at": 18,
+          "from": 0,
+          "beats": 3,
+          "db": -1,
+          "pan": -0.3,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 18.5625,
+          "from": 0,
+          "beats": 0.375,
+          "db": -0.5,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 18.75,
+          "from": 1,
+          "beats": 0.43499999999999994,
+          "db": -1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 19.5,
+          "from": 0,
+          "beats": 0.375,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 20.0625,
+          "from": 0,
+          "beats": 0.375,
+          "db": -0.5,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 20.25,
+          "from": 1,
+          "beats": 0.43499999999999994,
+          "db": -1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 21,
+          "from": 1,
+          "beats": 0.36,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 21.375,
+          "from": 1,
+          "beats": 0.34500000000000003,
+          "db": 0,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 21.75,
+          "from": 1,
+          "beats": 0.39,
+          "db": 1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699115",
+          "at": 22.125,
+          "from": 0,
+          "beats": 0.2475,
+          "db": -1,
+          "pan": 0,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        },
+        {
+          "id": "fs-699043",
+          "at": 22.5,
+          "from": 0.48,
+          "beats": 0.585,
+          "db": -1,
+          "pan": 0.12,
+          "fadeIn": 0.002,
+          "fadeOut": 0.03
+        }
+      ]
+    }
+  },
+  "gains": [
+    1,
+    0.36
+  ],
+  "ceiling": 0.85
+}

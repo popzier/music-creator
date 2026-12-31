@@ -1,0 +1,490 @@
+{
+  "engine": "cc0-loops",
+  "text": "左侧黑翼向下笼住红焰，右侧红衣人物腾空，青蓝光球和白尾向外卷。下方有紫色弓刃、炮口火光与暗处露出的獠牙，上方金色大字横跨两边。用左侧低号与右侧竖琴交锋，短促鼓点从下方切入，中段悬停后让低音和急拨弦同时冲回，最后齐落再留一道光尾。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 128,
+  "key": "Fm",
+  "arrangement": [
+    {
+      "id": "fs-699076",
+      "at": 0,
+      "from": 0,
+      "beats": 4.05,
+      "db": 4,
+      "pan": -0.26,
+      "fadeIn": 0.003,
+      "fadeOut": 0.2
+    },
+    {
+      "id": "fs-699106",
+      "at": 0,
+      "from": 0,
+      "beats": 1.4,
+      "db": -1,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699111",
+      "at": 0.5,
+      "from": 0,
+      "beats": 2.48,
+      "db": 0.7,
+      "pan": -0.3,
+      "fadeIn": 0.008,
+      "fadeOut": 0.17
+    },
+    {
+      "id": "fs-699090",
+      "at": 1,
+      "from": 9,
+      "beats": 2.2,
+      "db": -11,
+      "pan": -0.48,
+      "fadeIn": 0.02,
+      "fadeOut": 0.1
+    },
+    {
+      "id": "fs-699110",
+      "at": 1.5,
+      "from": 9,
+      "beats": 6.25,
+      "db": -12,
+      "pan": 0.36,
+      "fadeIn": 0.66,
+      "fadeOut": 0.25
+    },
+    {
+      "id": "fs-699106",
+      "at": 3,
+      "from": 3,
+      "beats": 1,
+      "db": -3,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699073",
+      "at": 3.87,
+      "from": 3.87,
+      "beats": 4.13,
+      "db": 3.5,
+      "pan": 0.5,
+      "fadeIn": 0.06,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "fs-699076",
+      "at": 5,
+      "from": 5,
+      "beats": 2.45,
+      "db": 0.5,
+      "pan": -0.23,
+      "fadeIn": 0.01,
+      "fadeOut": 0.15
+    },
+    {
+      "id": "fs-699092",
+      "at": 5.5,
+      "from": 1.5,
+      "beats": 1.5,
+      "db": -14,
+      "pan": 0.35,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699108",
+      "at": 6.5,
+      "from": 14.5,
+      "beats": 1.6,
+      "db": -6,
+      "pan": 0.38,
+      "fadeIn": 0.05,
+      "fadeOut": 0.025
+    },
+    {
+      "id": "fs-699058",
+      "at": 8,
+      "from": 0,
+      "beats": 6.94,
+      "db": -0.3,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699076",
+      "at": 8,
+      "from": 16,
+      "beats": 4.02,
+      "db": 3,
+      "pan": -0.17,
+      "fadeIn": 0.003,
+      "fadeOut": 0.08
+    },
+    {
+      "id": "fs-699111",
+      "at": 8,
+      "from": 8,
+      "beats": 7,
+      "db": 1,
+      "pan": -0.14,
+      "fadeIn": 0.018,
+      "fadeOut": 0.09
+    },
+    {
+      "id": "fs-699074",
+      "at": 8,
+      "from": 16,
+      "beats": 6.88,
+      "db": -10,
+      "pan": 0.22,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699073",
+      "at": 8,
+      "from": 16,
+      "beats": 3.95,
+      "db": -4,
+      "pan": 0.41,
+      "fadeIn": 0.03,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "fs-699076",
+      "at": 12,
+      "from": 24,
+      "beats": 3.2,
+      "db": 3,
+      "pan": -0.16,
+      "fadeIn": 0.003,
+      "fadeOut": 0.14
+    },
+    {
+      "id": "fs-699092",
+      "at": 12,
+      "from": 8,
+      "beats": 2.83,
+      "db": -12,
+      "pan": -0.4,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699110",
+      "at": 12,
+      "from": 12,
+      "beats": 3.39,
+      "db": -9,
+      "pan": 0.47,
+      "fadeIn": 0.38,
+      "fadeOut": 0.08
+    },
+    {
+      "id": "fs-699106",
+      "at": 14.75,
+      "from": 2,
+      "beats": 1,
+      "db": -6,
+      "pan": -0.25,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699090",
+      "at": 15.1,
+      "from": 1,
+      "beats": 0.66,
+      "db": -11,
+      "pan": 0.45,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699073",
+      "at": 15.5,
+      "from": 11.5,
+      "beats": 4.5,
+      "db": 3.3,
+      "pan": 0.43,
+      "fadeIn": 0.05,
+      "fadeOut": 0.08
+    },
+    {
+      "id": "fs-699110",
+      "at": 16,
+      "from": 8,
+      "beats": 3.93,
+      "db": -9,
+      "pan": 0.55,
+      "fadeIn": 0.32,
+      "fadeOut": 0.14
+    },
+    {
+      "id": "fs-699108",
+      "at": 18,
+      "from": 14,
+      "beats": 2.01,
+      "db": -5,
+      "pan": -0.3,
+      "fadeIn": 0.08,
+      "fadeOut": 0.015
+    },
+    {
+      "id": "fs-699074",
+      "at": 19,
+      "from": 13,
+      "beats": 0.48,
+      "db": -9,
+      "pan": 0.22,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699074",
+      "at": 19.5,
+      "from": 13,
+      "beats": 0.37,
+      "db": -7,
+      "pan": -0.25,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699106",
+      "at": 20,
+      "from": 0,
+      "beats": 6.47,
+      "db": 0.25,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699105",
+      "at": 20,
+      "from": 0,
+      "beats": 3.85,
+      "db": 2.6,
+      "pan": -0.1,
+      "fadeIn": 0.003,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "fs-699111",
+      "at": 20,
+      "from": 0,
+      "beats": 4,
+      "db": 1.5,
+      "pan": -0.18,
+      "fadeIn": 0.006,
+      "fadeOut": 0.04
+    },
+    {
+      "id": "fs-699073",
+      "at": 20,
+      "from": 0,
+      "beats": 3.9,
+      "db": -3,
+      "pan": 0.39,
+      "fadeIn": 0.03,
+      "fadeOut": 0.17
+    },
+    {
+      "id": "fs-699092",
+      "at": 20,
+      "from": 0,
+      "beats": 6.66,
+      "db": -11,
+      "pan": 0.36,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699074",
+      "at": 20,
+      "from": 8,
+      "beats": 7.43,
+      "db": -10,
+      "pan": -0.32,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699058",
+      "at": 21.5,
+      "from": 0,
+      "beats": 0.5,
+      "db": -4,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699058",
+      "at": 23.5,
+      "from": 0,
+      "beats": 0.5,
+      "db": -3,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699076",
+      "at": 24,
+      "from": 28,
+      "beats": 3.61,
+      "db": 2.1,
+      "pan": -0.16,
+      "fadeIn": 0.005,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "fs-699111",
+      "at": 24,
+      "from": 4,
+      "beats": 3.54,
+      "db": 1.5,
+      "pan": -0.13,
+      "fadeIn": 0.005,
+      "fadeOut": 0.06
+    },
+    {
+      "id": "fs-699110",
+      "at": 24,
+      "from": 12,
+      "beats": 3.68,
+      "db": -7,
+      "pan": 0.47,
+      "fadeIn": 0.3,
+      "fadeOut": 0.09
+    },
+    {
+      "id": "fs-699058",
+      "at": 24,
+      "from": 0,
+      "beats": 0.86,
+      "db": -1,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699058",
+      "at": 25.5,
+      "from": 0,
+      "beats": 0.49,
+      "db": -3,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699058",
+      "at": 26.5,
+      "from": 0,
+      "beats": 0.5,
+      "db": -3,
+      "pan": 0.27,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699108",
+      "at": 26.5,
+      "from": 15,
+      "beats": 1.18,
+      "db": -8,
+      "pan": 0.22,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699058",
+      "at": 27,
+      "from": 2,
+      "beats": 0.42,
+      "db": -2,
+      "pan": -0.25,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699106",
+      "at": 28,
+      "from": 0,
+      "beats": 1.9,
+      "db": 0.6,
+      "pan": 0,
+      "fadeIn": 0.003,
+      "fadeOut": 0.03
+    },
+    {
+      "id": "fs-699076",
+      "at": 28,
+      "from": 0,
+      "beats": 4,
+      "db": 4,
+      "pan": -0.08,
+      "fadeIn": 0.003,
+      "fadeOut": 0.66
+    },
+    {
+      "id": "fs-699073",
+      "at": 28,
+      "from": 0,
+      "beats": 2.4,
+      "db": 2,
+      "pan": 0.38,
+      "fadeIn": 0.009,
+      "fadeOut": 0.29
+    },
+    {
+      "id": "fs-699110",
+      "at": 28,
+      "from": 10,
+      "beats": 4,
+      "db": -10,
+      "pan": 0.19,
+      "fadeIn": 0.025,
+      "fadeOut": 1.38
+    },
+    {
+      "id": "fs-699090",
+      "at": 28,
+      "from": 9.86,
+      "beats": 1.72,
+      "db": -12,
+      "pan": -0.25,
+      "fadeIn": 0.02,
+      "fadeOut": 0.22
+    },
+    {
+      "id": "fs-699111",
+      "at": 28,
+      "from": 8,
+      "beats": 1.98,
+      "db": 0,
+      "pan": -0.25,
+      "fadeIn": 0.015,
+      "fadeOut": 0.51
+    },
+    {
+      "id": "fs-699073",
+      "at": 30.25,
+      "from": 6.25,
+      "beats": 1.75,
+      "db": -5,
+      "pan": -0.34,
+      "fadeIn": 0.11,
+      "fadeOut": 0.65
+    }
+  ]
+}

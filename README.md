@@ -4,6 +4,14 @@
 
 > 用 $music-creator 给这张跑酷图做 15 秒配乐。开头直接冲刺，中间腾空时抽走贝斯，落地时恢复。保留鼓点，不加人声。
 
+## 五张游戏图，五首 15 秒配乐
+
+[下载独立试听页（HTML，约 52 MB）](https://github.com/popzier/music-creator/releases/download/qq-games-pads/music-creator-games.html) · [浏览图片、配方和音频](examples/qq-games-pads/)
+
+下载 HTML 后直接用浏览器打开，无需安装依赖。选一款游戏，点通道名独听乐器，点方格从该小节播放。切换「按小节」和「自由切分」可在同一时间点比较两个版本。
+
+已克隆仓库时，直接打开 `examples/qq-games-pads/index.html`。例如选《天天酷跑》，听第 5 秒贝斯让位给铺底，再听第 10 秒贝斯回来。
+
 ## 安装
 
 需要 Git、Node.js 18+ 和 FFmpeg。导出 MP3 需要 FFmpeg 的 `libmp3lame` 编码器，变速或移调需要 `rubberband` 滤镜。素材已包含在仓库中，渲染可离线完成。

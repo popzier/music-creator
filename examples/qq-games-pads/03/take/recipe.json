@@ -1,0 +1,60 @@
+{
+  "engine": "cc0-loops",
+  "text": "两边武将相对，沿用一条鼓组。上半段是竖琴，吉他在第五小节接过来，两小节后交还给竖琴。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 128,
+  "key": "Gm",
+  "kit": "incarnation",
+  "pads": {
+    "drums": {
+      "id": "fs-699070",
+      "db": -3
+    },
+    "bass": {
+      "id": "fs-699069",
+      "db": -2
+    },
+    "chords": {
+      "id": "fs-699072",
+      "db": -4
+    },
+    "lead": {
+      "id": "fs-699073",
+      "db": -3
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "drums",
+        "lead"
+      ]
+    },
+    {
+      "bar": 3,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "drums",
+        "bass",
+        "chords"
+      ]
+    },
+    {
+      "bar": 7,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    }
+  ]
+}

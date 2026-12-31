@@ -1,0 +1,53 @@
+{
+  "engine": "cc0-loops",
+  "text": "迎面冲刺。鼓组和主奏持续六小节，中间两小节用铺底替换贝斯表现腾空，贝斯回来时落地。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 96,
+  "key": "C",
+  "kit": "detached",
+  "pads": {
+    "drums": {
+      "id": "fs-699049",
+      "db": -1
+    },
+    "bass": {
+      "id": "fs-699045",
+      "db": -2
+    },
+    "lead": {
+      "id": "fs-699047",
+      "db": -5
+    },
+    "texture": {
+      "id": "fs-699051",
+      "db": -8
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    },
+    {
+      "bar": 3,
+      "on": [
+        "drums",
+        "lead",
+        "texture"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    }
+  ]
+}

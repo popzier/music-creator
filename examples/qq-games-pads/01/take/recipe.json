@@ -1,0 +1,53 @@
+{
+  "engine": "cc0-loops",
+  "text": "格子和金球用轻快的琴声表现。先让鼓和钢琴跑一小节，滑音和贝斯再一起加入，最后两小节撤掉贝斯。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 112,
+  "key": "D#",
+  "kit": "kthnxbye",
+  "pads": {
+    "drums": {
+      "id": "fs-699081",
+      "db": -4
+    },
+    "bass": {
+      "id": "fs-699079",
+      "db": -2
+    },
+    "chords": {
+      "id": "fs-699085",
+      "db": -1
+    },
+    "lead": {
+      "id": "fs-699080",
+      "db": -6
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "drums",
+        "chords"
+      ]
+    },
+    {
+      "bar": 2,
+      "on": [
+        "drums",
+        "bass",
+        "chords",
+        "lead"
+      ]
+    },
+    {
+      "bar": 6,
+      "on": [
+        "drums",
+        "chords",
+        "lead"
+      ]
+    }
+  ]
+}
