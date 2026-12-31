@@ -1,0 +1,753 @@
+[
+  {
+    "id": "window",
+    "title": "窗边琴声",
+    "style": "Lo-Fi",
+    "bpm": 85,
+    "key": "Gm",
+    "parts": {
+      "drums": "lf-d271",
+      "bass": "lf-b261",
+      "chords": "lf-c255",
+      "melody": "lf-m253"
+    }
+  },
+  {
+    "id": "swing",
+    "title": "午后摇摆",
+    "style": "Lo-Fi",
+    "bpm": 85,
+    "key": "Gm",
+    "parts": {
+      "drums": "lf-d290",
+      "bass": "lf-b262",
+      "chords": "lf-c256",
+      "melody": "lf-m259"
+    }
+  },
+  {
+    "id": "porch",
+    "title": "木吉他与风",
+    "style": "Lo-Fi",
+    "bpm": 85,
+    "key": "Gm",
+    "parts": {
+      "drums": "lf-d309",
+      "bass": "lf-b264",
+      "chords": "lf-c251",
+      "melody": "lf-m260"
+    }
+  },
+  {
+    "id": "lamps",
+    "title": "夜读",
+    "style": "Lo-Fi",
+    "bpm": 85,
+    "key": "Gm",
+    "parts": {
+      "drums": "lf-d298",
+      "bass": "lf-b263",
+      "chords": "lf-c257",
+      "melody": "lf-m332"
+    }
+  },
+  {
+    "id": "skips",
+    "title": "错拍霓虹",
+    "style": "UK Garage",
+    "bpm": 132,
+    "key": "Cm",
+    "parts": {
+      "drums": "uk-d131",
+      "bass": "uk-b149",
+      "chords": "uk-c166",
+      "melody": "uk-m169"
+    }
+  },
+  {
+    "id": "metro",
+    "title": "末班地铁",
+    "style": "UK Garage",
+    "bpm": 134,
+    "key": "Gm",
+    "parts": {
+      "drums": "uk-d133",
+      "bass": "uk-b145",
+      "chords": "uk-c184",
+      "melody": "uk-m171"
+    }
+  },
+  {
+    "id": "mist",
+    "title": "雾灯",
+    "style": "UK Garage",
+    "bpm": 132,
+    "key": "Em",
+    "parts": {
+      "drums": "uk-d139",
+      "bass": "uk-b159",
+      "chords": "uk-c181",
+      "melody": "uk-m175"
+    }
+  },
+  {
+    "id": "breeze",
+    "title": "海岸微风",
+    "style": "Afrobeats",
+    "bpm": 106,
+    "key": "Bm",
+    "parts": {
+      "drums": "af-d36",
+      "bass": "af-b60",
+      "chords": "af-c71",
+      "melody": "af-m81"
+    }
+  },
+  {
+    "id": "island",
+    "title": "落日岛屿",
+    "style": "Afrobeats",
+    "bpm": 102,
+    "key": "Bb",
+    "parts": {
+      "drums": "af-d44",
+      "bass": "af-b64",
+      "chords": "af-c75",
+      "melody": "af-m92"
+    }
+  },
+  {
+    "id": "market",
+    "title": "周末集市",
+    "style": "Afrobeats",
+    "bpm": 108,
+    "key": "C",
+    "parts": {
+      "drums": "af-d49",
+      "bass": "af-b63",
+      "chords": "af-c69",
+      "melody": "af-m94"
+    }
+  },
+  {
+    "id": "chrome",
+    "title": "暗银",
+    "style": "Trap",
+    "bpm": 140,
+    "key": "Gm",
+    "parts": {
+      "drums": "tr-d545",
+      "bass": "tr-b502",
+      "chords": null,
+      "melody": "tr-m430"
+    }
+  },
+  {
+    "id": "glow",
+    "title": "微光",
+    "style": "Trap",
+    "bpm": 140,
+    "key": "Dm",
+    "parts": {
+      "drums": "tr-d552",
+      "bass": "tr-b508",
+      "chords": null,
+      "melody": "tr-m461"
+    }
+  },
+  {
+    "id": "drift",
+    "title": "慢镜漂移",
+    "style": "Trap",
+    "bpm": 130,
+    "key": "Em",
+    "parts": {
+      "drums": "tr-d543",
+      "bass": "tr-b517",
+      "chords": null,
+      "melody": "tr-m427"
+    }
+  },
+  {
+    "id": "chase",
+    "title": "追影",
+    "style": "Trap",
+    "bpm": 145,
+    "key": "F#m",
+    "parts": {
+      "drums": "tr-d546",
+      "bass": "tr-b504",
+      "chords": null,
+      "melody": "tr-m458"
+    }
+  },
+  {
+    "id": "city-dreams",
+    "title": "城市梦境",
+    "style": "Electronic",
+    "bpm": 100,
+    "key": "Bm",
+    "parts": {
+      "drums": [
+        "fs-699038",
+        "fs-699043"
+      ],
+      "bass": [
+        "fs-699036"
+      ],
+      "chords": [
+        "fs-699037",
+        "fs-699039"
+      ],
+      "melody": [
+        "fs-699041",
+        "fs-699042"
+      ],
+      "vox": [
+        "fs-699044"
+      ],
+      "fx": null
+    },
+    "bars": 8,
+    "original": "City Dreams",
+    "scene": "电钢与吉他 · 夜景慢镜",
+    "vocal": "人声切片",
+    "master": {
+      "id": "fs-699040",
+      "style": "Electronic",
+      "bpm": 100,
+      "key": "Bm",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 8,
+      "seconds": 19.2,
+      "name": "City Dreams Full Kit",
+      "file": "previews/city-dreams.mp3",
+      "pack": "City Dreams",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39036/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699040/",
+      "download": "https://cdn.freesound.org/previews/699/699040_11532701-hq.mp3",
+      "sha256": "0a7edcbfb06bb4a83f3ebdd3d5f1367361c525070b8dd8213de917dbf9495bd5",
+      "kit": "city-dreams",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699044",
+      "fs-699043",
+      "fs-699042",
+      "fs-699041",
+      "fs-699039",
+      "fs-699038",
+      "fs-699037",
+      "fs-699036"
+    ]
+  },
+  {
+    "id": "detached",
+    "title": "失重瞬间",
+    "style": "Electronic",
+    "bpm": 86,
+    "key": "C",
+    "parts": {
+      "drums": [
+        "fs-699049",
+        "fs-699053"
+      ],
+      "bass": [
+        "fs-699045"
+      ],
+      "chords": [
+        "fs-699051",
+        "fs-699054"
+      ],
+      "melody": [
+        "fs-699047"
+      ],
+      "vox": null,
+      "fx": null
+    },
+    "bars": 4,
+    "original": "Detached",
+    "scene": "切分合成器 · 角色亮相",
+    "vocal": "无独立人声轨",
+    "master": {
+      "id": "fs-699050",
+      "style": "Electronic",
+      "bpm": 86,
+      "key": "C",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 4,
+      "seconds": 11.1628,
+      "name": "Detached Full Kit",
+      "file": "previews/detached.mp3",
+      "pack": "Detached",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39037/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699050/",
+      "download": "https://cdn.freesound.org/previews/699/699050_11532701-hq.mp3",
+      "sha256": "a8b09d4b3527af3ecc9fccb832201d078e266e01ea31de547b13466338fbe80e",
+      "kit": "detached",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699055",
+      "fs-699054",
+      "fs-699053",
+      "fs-699052",
+      "fs-699051",
+      "fs-699049",
+      "fs-699048",
+      "fs-699047",
+      "fs-699046",
+      "fs-699045"
+    ]
+  },
+  {
+    "id": "in-the-clouds",
+    "title": "云上漫步",
+    "style": "Electronic",
+    "bpm": 132,
+    "key": "G",
+    "parts": {
+      "drums": [
+        "fs-699058",
+        "fs-699067"
+      ],
+      "bass": null,
+      "chords": [
+        "fs-699056",
+        "fs-699057",
+        "fs-699065"
+      ],
+      "melody": [
+        "fs-699064",
+        "fs-699068"
+      ],
+      "vox": [
+        "fs-699059",
+        "fs-699060",
+        "fs-699061"
+      ],
+      "fx": null
+    },
+    "bars": 8,
+    "original": "In The Clouds",
+    "scene": "钢琴与氛围铺底 · 幻想探索",
+    "vocal": "人声切片",
+    "master": {
+      "id": "fs-699062",
+      "style": "Electronic",
+      "bpm": 132,
+      "key": "G",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 8,
+      "seconds": 14.5454,
+      "name": "In The Clouds Full Kit",
+      "file": "previews/in-the-clouds.mp3",
+      "pack": "In The Clouds",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39038/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699062/",
+      "download": "https://cdn.freesound.org/previews/699/699062_11532701-hq.mp3",
+      "sha256": "f50ab485eb554b4ff91b550a44af9d51a3544d56e0b3c284b602bab0a561966e",
+      "kit": "in-the-clouds",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699068",
+      "fs-699067",
+      "fs-699065",
+      "fs-699064",
+      "fs-699063",
+      "fs-699061",
+      "fs-699060",
+      "fs-699059",
+      "fs-699058",
+      "fs-699057",
+      "fs-699056"
+    ]
+  },
+  {
+    "id": "incarnation",
+    "title": "灵光重现",
+    "style": "Electronic",
+    "bpm": 117,
+    "key": "Gm",
+    "parts": {
+      "drums": [
+        "fs-699070",
+        "fs-699075"
+      ],
+      "bass": [
+        "fs-699077",
+        "fs-699076"
+      ],
+      "chords": [
+        "fs-699072"
+      ],
+      "melody": [
+        "fs-699073"
+      ],
+      "vox": [
+        "fs-699078"
+      ],
+      "fx": null
+    },
+    "bars": 8,
+    "original": "Incarnation",
+    "scene": "竖琴切片 · 魔法转场",
+    "vocal": "人声切片",
+    "master": {
+      "id": "fs-699071",
+      "style": "Electronic",
+      "bpm": 117,
+      "key": "Gm",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 8,
+      "seconds": 16.4103,
+      "name": "Incarnation Full Kit",
+      "file": "previews/incarnation.mp3",
+      "pack": "Incarnation",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39039/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699071/",
+      "download": "https://cdn.freesound.org/previews/699/699071_11532701-hq.mp3",
+      "sha256": "255ed9da2873ec220c155105591186108e842222c262c72d1da222db3da6a987",
+      "kit": "incarnation",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699078",
+      "fs-699077",
+      "fs-699076",
+      "fs-699075",
+      "fs-699074",
+      "fs-699073",
+      "fs-699072",
+      "fs-699070",
+      "fs-699069"
+    ]
+  },
+  {
+    "id": "kthnxbye",
+    "title": "像素汽水",
+    "style": "Electronic",
+    "bpm": 104,
+    "key": "D#",
+    "parts": {
+      "drums": [
+        "fs-699081",
+        "fs-699084"
+      ],
+      "bass": [
+        "fs-699079"
+      ],
+      "chords": [
+        "fs-699083",
+        "fs-699085"
+      ],
+      "melody": [
+        "fs-699086"
+      ],
+      "vox": null,
+      "fx": null
+    },
+    "bars": 8,
+    "original": "KTHNXBYE",
+    "scene": "跳音与钢琴 · 休闲闯关",
+    "vocal": "无独立人声轨",
+    "master": {
+      "id": "fs-699082",
+      "style": "Electronic",
+      "bpm": 104,
+      "key": "D#",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 8,
+      "seconds": 18.4615,
+      "name": "KTHNXBYE Full Kit",
+      "file": "previews/kthnxbye.mp3",
+      "pack": "KTHNXBYE",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39040/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699082/",
+      "download": "https://cdn.freesound.org/previews/699/699082_11532701-hq.mp3",
+      "sha256": "208fcc32289198f109667aea1fdfa116d33ff6ccfbf15b6f12d5fbefecabe4fc",
+      "kit": "kthnxbye",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699086",
+      "fs-699085",
+      "fs-699084",
+      "fs-699083",
+      "fs-699081",
+      "fs-699080",
+      "fs-699079"
+    ]
+  },
+  {
+    "id": "krampus",
+    "title": "怪诞机关",
+    "style": "Electronic",
+    "bpm": 134,
+    "key": "Dm",
+    "parts": {
+      "drums": [
+        "fs-699089",
+        "fs-699092"
+      ],
+      "bass": [
+        "fs-699087"
+      ],
+      "chords": null,
+      "melody": [
+        "fs-699093"
+      ],
+      "vox": null,
+      "fx": [
+        "fs-699090"
+      ]
+    },
+    "bars": 4,
+    "original": "Krampus",
+    "scene": "电子短音 · 陷阱触发",
+    "vocal": "无独立人声轨",
+    "master": {
+      "id": "fs-699091",
+      "style": "Electronic",
+      "bpm": 134,
+      "key": "Dm",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 4,
+      "seconds": 7.16417,
+      "name": "Krampus Full Kit",
+      "file": "previews/krampus.mp3",
+      "pack": "Krampus",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39041/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699091/",
+      "download": "https://cdn.freesound.org/previews/699/699091_11532701-hq.mp3",
+      "sha256": "ad725139b1602054cb05b7f8eb4a9fe3eada014d114076b47f32e8ecee90c7f4",
+      "kit": "krampus",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699094",
+      "fs-699093",
+      "fs-699092",
+      "fs-699090",
+      "fs-699089",
+      "fs-699088",
+      "fs-699087"
+    ]
+  },
+  {
+    "id": "menace",
+    "title": "故障警报",
+    "style": "Electronic",
+    "bpm": 86,
+    "key": "Fm",
+    "parts": {
+      "drums": [
+        "fs-699097",
+        "fs-699103"
+      ],
+      "bass": [
+        "fs-699095"
+      ],
+      "chords": null,
+      "melody": [
+        "fs-699101"
+      ],
+      "vox": [
+        "fs-699104"
+      ],
+      "fx": [
+        "fs-699099"
+      ]
+    },
+    "bars": 4,
+    "original": "Menace",
+    "scene": "失真低音 · 战斗重击",
+    "vocal": "人声切片",
+    "master": {
+      "id": "fs-699098",
+      "style": "Electronic",
+      "bpm": 86,
+      "key": "Fm",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 4,
+      "seconds": 11.1628,
+      "name": "Menace Full Kit",
+      "file": "previews/menace.mp3",
+      "pack": "Menace",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39042/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699098/",
+      "download": "https://cdn.freesound.org/previews/699/699098_11532701-hq.mp3",
+      "sha256": "1eb477a38b45e0c731c8cceac2d583aa954672643a4b2107bf614a0f45b6686d",
+      "kit": "menace",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699104",
+      "fs-699103",
+      "fs-699102",
+      "fs-699101",
+      "fs-699100",
+      "fs-699099",
+      "fs-699097",
+      "fs-699096",
+      "fs-699095"
+    ]
+  },
+  {
+    "id": "on-the-run",
+    "title": "暗巷追击",
+    "style": "Electronic",
+    "bpm": 128,
+    "key": "Dm",
+    "parts": {
+      "drums": [
+        "fs-699106",
+        "fs-699109"
+      ],
+      "bass": [
+        "fs-699105"
+      ],
+      "chords": null,
+      "melody": [
+        "fs-699111"
+      ],
+      "vox": null,
+      "fx": [
+        "fs-699108",
+        "fs-699110"
+      ]
+    },
+    "bars": 4,
+    "original": "On The Run",
+    "scene": "反向音效 · 追逐跑酷",
+    "vocal": "无独立人声轨",
+    "master": {
+      "id": "fs-699107",
+      "style": "Electronic",
+      "bpm": 128,
+      "key": "Dm",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 4,
+      "seconds": 7.5,
+      "name": "On The Run Full Kit",
+      "file": "previews/on-the-run.mp3",
+      "pack": "On The Run",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39043/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699107/",
+      "download": "https://cdn.freesound.org/previews/699/699107_11532701-hq.mp3",
+      "sha256": "6c57b707abdafaa98edccaccb40957451c2968e8ecd78ea6d8611337848f2fe1",
+      "kit": "on-the-run",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699111",
+      "fs-699110",
+      "fs-699109",
+      "fs-699108",
+      "fs-699106",
+      "fs-699105"
+    ]
+  },
+  {
+    "id": "oneness",
+    "title": "暗夜回声",
+    "style": "Electronic",
+    "bpm": 102,
+    "key": "Dm",
+    "parts": {
+      "drums": [
+        "fs-699115",
+        "fs-699116"
+      ],
+      "bass": [
+        "fs-699113"
+      ],
+      "chords": [
+        "fs-699117"
+      ],
+      "melody": [
+        "fs-699118"
+      ],
+      "vox": [
+        "fs-699114"
+      ],
+      "fx": null
+    },
+    "bars": 8,
+    "original": "Oneness",
+    "scene": "脉冲节拍 · 悬疑潜行",
+    "vocal": "呼吸声",
+    "master": {
+      "id": "fs-699112",
+      "style": "Electronic",
+      "bpm": 102,
+      "key": "Dm",
+      "role": "mix",
+      "part": "作者混音",
+      "category": "Mix",
+      "bars": 8,
+      "seconds": 18.8235,
+      "name": "Oneness Full Kit",
+      "file": "previews/oneness.mp3",
+      "pack": "Oneness",
+      "author": "deadrobotmusic",
+      "license": "CC0-1.0",
+      "aiGenerated": null,
+      "packUrl": "https://freesound.org/people/deadrobotmusic/packs/39044/",
+      "source": "https://freesound.org/people/deadrobotmusic/sounds/699112/",
+      "download": "https://cdn.freesound.org/previews/699/699112_11532701-hq.mp3",
+      "sha256": "917833a0507ab31eefc05285b619ec4ae0b353a0c7261e84e8a54c6b97b43f23",
+      "kit": "oneness",
+      "alternate": false
+    },
+    "stems": [
+      "fs-699118",
+      "fs-699117",
+      "fs-699116",
+      "fs-699115",
+      "fs-699114",
+      "fs-699113"
+    ]
+  }
+]

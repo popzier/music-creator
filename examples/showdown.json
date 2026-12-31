@@ -1,0 +1,60 @@
+{
+  "engine": "cc0-loops",
+  "text": "蓝红双方对峙，低音贯穿。第三小节加入重鼓，第五小节抽走琶音换轻打击，最后两小节琶音回归。",
+  "mode": "video",
+  "seconds": 15,
+  "bpm": 128,
+  "key": "Dm",
+  "kit": "on-the-run",
+  "pads": {
+    "drums": {
+      "id": "fs-699106",
+      "db": -4
+    },
+    "percussion": {
+      "id": "fs-699109",
+      "db": -14
+    },
+    "bass": {
+      "id": "fs-699105",
+      "db": -2
+    },
+    "lead": {
+      "id": "fs-699111",
+      "db": -4
+    }
+  },
+  "scenes": [
+    {
+      "bar": 1,
+      "on": [
+        "bass",
+        "lead"
+      ]
+    },
+    {
+      "bar": 3,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    },
+    {
+      "bar": 5,
+      "on": [
+        "drums",
+        "percussion",
+        "bass"
+      ]
+    },
+    {
+      "bar": 7,
+      "on": [
+        "drums",
+        "bass",
+        "lead"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "music-creator"
+  short_description: "根据图片或一句话用本地 CC0 分轨按小节编曲，导出配乐和来源清单"
+  default_prompt: "用 $music-creator 根据这张图编排本地 CC0 分轨，生成 15 秒短视频配乐。"
