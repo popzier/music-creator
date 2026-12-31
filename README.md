@@ -1,55 +1,116 @@
-# music-creator
+<p align="center">
+  <strong>简体中文</strong> · <a href="README.en.md">English</a>
+</p>
 
-给 Codex 一张图片或一句描述，用本地 CC0 分轨编排短视频、口播和特效配乐。默认生成 15 秒纯音乐，保留完整乐句，按小节切换鼓组、贝斯、主奏与铺底等声部。
+<p align="center">
+  <img src="docs/music-creator.svg" width="104" height="104" alt="music-creator">
+</p>
 
-> 用 $music-creator 给这张跑酷图做 15 秒配乐。开头直接冲刺，中间腾空时抽走贝斯，落地时恢复。保留鼓点，不加人声。
+<h1 align="center">music-creator</h1>
 
-## 五张游戏图，五首 15 秒配乐
+<p align="center">
+  <strong>给 Codex 一张图或一句话，编一段 15 秒的配乐。</strong><br>
+  从本地 CC0 分轨中选择乐器，按小节安排进出，导出音频和可修改的配方。
+</p>
 
-点击画面播放，再点播放器里的扬声器图标取消静音。
+<p align="center">
+  <img src="docs/specs.svg" width="436" alt="Codex Skill · Node.js 18+ · FFmpeg · 244 条音频素材">
+</p>
+
+<p align="center">
+  <a href="#配乐示例">配乐示例</a> ·
+  <a href="#安装">安装</a> ·
+  <a href="#开始创作">开始创作</a> ·
+  <a href="#复现与修改">复现与修改</a> ·
+  <a href="#仓库导航">仓库导航</a> ·
+  <a href="#素材与授权">素材与授权</a>
+</p>
+
+<p align="center">
+  <strong>天天酷跑 · 《腾空》</strong>　96 BPM · C 大调<br>
+  <sub>点击画面播放，点扬声器图标取消静音。</sub>
+</p>
+
+https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186
+
+<p align="center">
+  <sub>鼓点始终向前。第 5 秒，贝斯让位给铺底，角色腾空。第 10 秒，贝斯回来，角色落地。</sub>
+</p>
+
+<details>
+<summary>查看五张创作参考图</summary>
+
+<p align="center">
+  <img src="examples/qq-games-pads/01/reference.png" width="19%" alt="QQ 堂">
+  <img src="examples/qq-games-pads/02/reference.jpg" width="19%" alt="QQ 幻想">
+  <img src="examples/qq-games-pads/03/reference.png" width="19%" alt="QQ 三国">
+  <img src="examples/qq-games-pads/04/reference.jpg" width="19%" alt="英雄联盟">
+  <img src="examples/qq-games-pads/05/reference.png" width="19%" alt="天天酷跑">
+</p>
+
+</details>
+
+## 配乐示例
+
+每首 15 秒。试着在《云纹小调》里听吉他什么时候进来，再听《隔阵应答》里吉他怎样接过竖琴的乐句。
 
 | 点击画面试听 | 画面与编曲 |
 | --- | --- |
-| https://github.com/user-attachments/assets/e6b11d59-96a5-4402-b324-3806009ecd9b | **QQ 堂** · 《方格跳步》<br>112 BPM · D#<br><br>鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 |
-| https://github.com/user-attachments/assets/bc27a378-2219-4972-bbf8-09881af95322 | **QQ 幻想** · 《云纹小调》<br>128 BPM · G<br><br>画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 |
-| https://github.com/user-attachments/assets/fde6a898-add2-4a0e-a4f1-23083a3e9018 | **QQ 三国** · 《隔阵应答》<br>128 BPM · Gm<br><br>两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 |
-| https://github.com/user-attachments/assets/5a6b7f33-cd92-493a-a4d6-10c8acd0fb20 | **英雄联盟** · 《对峙》<br>128 BPM · Dm<br><br>低音贯穿对峙场面。第 5 小节抽走琶音，留出两小节轻打击。 |
-| https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186 | **天天酷跑** · 《腾空》<br>96 BPM · C<br><br>第 5 秒抽走贝斯表现腾空，第 10 秒贝斯回归表现落地。 |
-
-在仓库中打开 `examples/qq-games-pads/index.html`，可以独听乐器、按小节跳转。每首的配方保存在对应编号的 `take/recipe.json` 中。图片版权归各自权利人所有。
+| https://github.com/user-attachments/assets/e6b11d59-96a5-4402-b324-3806009ecd9b | **QQ 堂 · 《方格跳步》**<br>112 BPM · D# 大调<br><br>鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 |
+| https://github.com/user-attachments/assets/bc27a378-2219-4972-bbf8-09881af95322 | **QQ 幻想 · 《云纹小调》**<br>128 BPM · G 大调<br><br>画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 |
+| https://github.com/user-attachments/assets/fde6a898-add2-4a0e-a4f1-23083a3e9018 | **QQ 三国 · 《隔阵应答》**<br>128 BPM · G 小调<br><br>两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 |
+| https://github.com/user-attachments/assets/5a6b7f33-cd92-493a-a4d6-10c8acd0fb20 | **英雄联盟 · 《对峙》**<br>128 BPM · D 小调<br><br>低音贯穿全曲。第 5 小节抽走琶音，改用轻打击，两个小节后琶音回归。 |
 
 ## 安装
 
-需要 Git、Node.js 18+ 和 FFmpeg。导出 MP3 需要 FFmpeg 的 `libmp3lame` 编码器，变速或移调需要 `rubberband` 滤镜。素材已包含在仓库中，渲染可离线完成。
+| 想做什么 | 需要什么 | 从哪里开始 |
+| --- | --- | --- |
+| 只听成品 | 浏览器 | 在本页直接播放，或下载仓库后打开 `examples/qq-games-pads/index.html`，独听乐器、按小节跳转。 |
+| 复现已有配方 | Node.js 18+、FFmpeg | 下载仓库，按[复现与修改](#复现与修改)运行渲染脚本。 |
+| 根据图片或描述编曲 | Codex、Git、Node.js 18+、FFmpeg | 运行下方命令安装 Skill，在新会话中输入 `$music-creator`。 |
 
 ```sh
 SKILL="${CODEX_HOME:-$HOME/.codex}/skills/music-creator"
 git clone --depth 1 https://github.com/popzier/music-creator.git "$SKILL"
-node "$SKILL/scripts/pads.cjs"
+cd "$SKILL"
+node scripts/pads.cjs
 ```
 
-在新的 Codex 会话中输入 `$music-creator`，附上图片或描述。由 Codex 理解画面并写出编曲配方，Node.js 脚本负责渲染。
+最后一行会列出九套素材和各套可用的声部。导出 MP3 需要 FFmpeg 的 `libmp3lame` 编码器，变速或移调需要 `rubberband` 滤镜。仓库已包含音频素材，配方可以离线渲染。
 
-## 试听与复现
+## 开始创作
 
-下载后，用浏览器打开 [本地试听页](assets/cc0-loops/index.html)，可按风格、速度、调性和声部筛选。查看 [九套分轨](references/stems.md) 或 [八通道编排规则](references/pads.md) 了解可选乐器与进出时机。
+**用图片配乐**　把图片附在消息里，告诉 Codex 画面中最重要的动作。
 
-在仓库根目录运行下列命令，可直接渲染 [对峙示例](examples/showdown.json)。低音贯穿八小节，重鼓在第三小节进入，第五小节轻打击替换琶音，第七小节琶音回归。
+> 用 $music-creator 给这张跑酷图配 15 秒音乐。开头直接冲刺，中间腾空时抽走贝斯，落地时恢复。保留鼓点，不加人声。
+
+**用一句话配乐**　写出场景和希望听到的变化。
+
+> 用 $music-creator 为一段夜景口播做 15 秒配乐。先用电钢琴，后半段加入轻鼓，给说话声留出空间。
+
+Codex 先选择一套分轨，再用 `pads` 指定乐器，用 `scenes` 安排各声部在哪一小节进入或退出。默认使用三到四轨，保留完整乐句。拿到第一版后，可以继续说「只让贝斯晚一小节回来，其他声部不动」。
+
+## 复现与修改
+
+在仓库根目录运行以下命令，用首页的[《腾空》配方](examples/qq-games-pads/05/take/recipe.json)渲染同一段音乐。
 
 ```sh
-cd "${CODEX_HOME:-$HOME/.codex}/skills/music-creator"
-node scripts/render.cjs ./output/showdown ./examples/showdown.json
+node scripts/render.cjs ./output/run ./examples/qq-games-pads/05/take/recipe.json
 ```
 
-输出包含 `mix.wav`、`mix.mp3`、`recipe.json` 和 `sources.json`。调整配方中的 `pads` 或 `scenes` 后，再指定一个新目录渲染，保留原版本。
+| 输出文件 | 用途 |
+| --- | --- |
+| `mix.wav`、`mix.mp3` | WAV 用于剪辑，MP3 用于试听。 |
+| `recipe.json` | 保存速度、调性、声部和切换小节。 |
+| `sources.json` | 核对每条素材的作者、来源、许可和校验值。 |
 
-## 素材与来源
+试着编辑输出的 `output/run/recipe.json`，把 `scenes` 最后一项的 `bar` 从 `5` 改成 `6`。在 96 BPM 的四四拍里，一小节是 2.5 秒。贝斯会在第 12.5 秒回归，鼓点和主奏保持不变。每次渲染使用新目录。
 
-- 默认使用 deadrobotmusic 在 Freesound 发布的 9 套素材，共 73 条独立分轨及备选轨。作者混音仅供试听。详见 [Freesound 清单](assets/cc0-loops/licenses/Freesound.md)。
-- 兼容模式提供 171 条来自 sample.cloud 的 Loop，覆盖 Lo-Fi、UK Garage、Afrobeats 和 Trap。发布方标注为 AI 生成。
-- [素材清单](assets/cc0-loops/catalog.csv) 记录原始链接、许可和 SHA-256。[来源说明](assets/cc0-loops/licenses/来源与授权.md) 中的 CC0 标记适用于对应音频素材。仓库不含 Launchpad 官方音频。
+```sh
+node scripts/render.cjs ./output/run-late ./output/run/recipe.json
+```
 
-## 测试
+## 检查与测试
 
 ```sh
 node tests/pads.cjs
@@ -57,4 +118,24 @@ node tests/arrangement.cjs
 node tests/loops.cjs --all
 ```
 
-另有可选的试听页测试 `node tests/loops-browser.cjs`，需要 Playwright 与 Google Chrome。
+安装 Playwright 和 Google Chrome 后，还可运行 `node tests/loops-browser.cjs`，检查素材试听、筛选和移动端布局。
+
+## 仓库导航
+
+| 路径 | 内容 |
+| --- | --- |
+| [SKILL.md](SKILL.md) | Codex 读图、选择声部和交付配乐的流程 |
+| [references/](references/) | [八通道规则](references/pads.md)、[九套分轨索引](references/stems.md)和[自由时间线](references/arrangement.md) |
+| [assets/cc0-loops/](assets/cc0-loops/) | 音频和素材清单。下载后打开其中的 `index.html`，按风格、速度、调性和声部筛选。 |
+| [examples/](examples/) | 五款游戏的配图、成品、配方和独听分轨，以及[《对峙》配方](examples/showdown.json) |
+| [scripts/](scripts/) · [tests/](tests/) | 编曲、渲染和自动化测试 |
+
+## 参与贡献
+
+欢迎在 [Issues](https://github.com/popzier/music-creator/issues) 提交问题或建议。遇到渲染问题时，请附上配方、Node.js 和 FFmpeg 版本，以及复现步骤。
+
+## 素材与授权
+
+- **默认素材**　[deadrobotmusic 在 Freesound 发布的九套素材](assets/cc0-loops/licenses/Freesound.md)包含 73 条分轨及备选轨。编曲使用独立分轨，作者混音仅供试听。
+- **补充素材**　兼容模式提供 171 条来自 sample.cloud 的 Loop，覆盖 Lo-Fi、UK Garage、Afrobeats 和 Trap。发布方标注为 AI 生成。
+- **许可范围**　[素材清单](assets/cc0-loops/catalog.csv)记录来源和 SHA-256。[CC0 说明](assets/cc0-loops/licenses/来源与授权.md)适用于对应音频素材。游戏图片版权归各自权利人所有，出处见[示例说明](examples/qq-games-pads/README.md#素材出处)。仓库不含 Launchpad 官方音频。
