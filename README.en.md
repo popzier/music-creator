@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <a href="#examples">Examples</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#first-track">First track</a> ·
-  <a href="#replay-and-edit">Replay and edit</a> ·
-  <a href="#repository-map">Repository map</a> ·
-  <a href="#sources-and-licensing">Sources and licensing</a>
+  <a href="#examples">Listen</a> ·
+  <a href="#installation">Install</a> ·
+  <a href="#first-track">Create</a> ·
+  <a href="#replay-and-edit">Edit</a> ·
+  <a href="#repository-map">Files</a> ·
+  <a href="#sources-and-licensing">Credits</a>
 </p>
 
 <p align="center">
