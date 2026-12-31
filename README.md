@@ -6,19 +6,17 @@
 
 ## 五张游戏图，五首 15 秒配乐
 
-[下载独立试听页（HTML，约 52 MB）](https://github.com/popzier/music-creator/releases/download/qq-games-pads/music-creator-games.html) · [下载五首新版及配方（ZIP）](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/five-pad-mixes.zip) · [查看示例目录](examples/qq-games-pads/)
+点击画面中的播放按钮，直接试听每首配乐。画面是创作时使用的参考图。
 
-下载 HTML 后用浏览器打开，所有图片和音频已内置。点通道名可独听乐器，点方格可从该小节播放。切换「按小节」与「自由切分」可比较同一时间点的两个版本。
+| 点击画面试听 | 画面与编曲 |
+| --- | --- |
+| https://github.com/user-attachments/assets/e6b11d59-96a5-4402-b324-3806009ecd9b | **QQ 堂** · 《方格跳步》<br>112 BPM · D#<br><br>鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 |
+| https://github.com/user-attachments/assets/bc27a378-2219-4972-bbf8-09881af95322 | **QQ 幻想** · 《云纹小调》<br>128 BPM · G<br><br>画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 |
+| https://github.com/user-attachments/assets/fde6a898-add2-4a0e-a4f1-23083a3e9018 | **QQ 三国** · 《隔阵应答》<br>128 BPM · Gm<br><br>两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 |
+| https://github.com/user-attachments/assets/5a6b7f33-cd92-493a-a4d6-10c8acd0fb20 | **英雄联盟** · 《对峙》<br>128 BPM · Dm<br><br>低音贯穿对峙场面。第 5 小节抽走琶音，留出两小节轻打击。 |
+| https://github.com/user-attachments/assets/752d1150-ce9b-497a-8a3b-b00023fac186 | **天天酷跑** · 《腾空》<br>96 BPM · C<br><br>第 5 秒抽走贝斯表现腾空，第 10 秒贝斯回归表现落地。 |
 
-| 输入图片 | 作品 | 画面如何变成音乐 | 试听与复现 |
-| --- | --- | --- | --- |
-| [<img src="examples/qq-games-pads/01/reference.png" alt="QQ 堂参考图" width="180">](examples/qq-games-pads/01/reference.png) | **QQ 堂**<br>《方格跳步》<br>112 BPM · D# | 鼓和钢琴先走一小节，滑音与贝斯一起加入，表现连续跳格。 | [新版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/01/take/mix.mp3) · [旧版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/01/previous/mix.mp3)<br>[WAV](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/01/take/mix.wav) · [配方](examples/qq-games-pads/01/take/recipe.json) |
-| [<img src="examples/qq-games-pads/02/reference.jpg" alt="QQ 幻想参考图" width="180">](examples/qq-games-pads/02/reference.jpg) | **QQ 幻想**<br>《云纹小调》<br>128 BPM · G | 画面留白多，全曲不用鼓。钢琴先独奏，吉他从第 3 小节接入。 | [新版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/02/take/mix.mp3) · [旧版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/02/previous/mix.mp3)<br>[WAV](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/02/take/mix.wav) · [配方](examples/qq-games-pads/02/take/recipe.json) |
-| [<img src="examples/qq-games-pads/03/reference.png" alt="QQ 三国参考图" width="180">](examples/qq-games-pads/03/reference.png) | **QQ 三国**<br>《隔阵应答》<br>128 BPM · Gm | 两边武将对阵，竖琴和吉他轮流应答，鼓组保持不变。 | [新版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/03/take/mix.mp3) · [旧版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/03/previous/mix.mp3)<br>[WAV](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/03/take/mix.wav) · [配方](examples/qq-games-pads/03/take/recipe.json) |
-| [<img src="examples/qq-games-pads/04/reference.jpg" alt="英雄联盟参考图" width="180">](examples/qq-games-pads/04/reference.jpg) | **英雄联盟**<br>《对峙》<br>128 BPM · Dm | 低音贯穿对峙场面。第 5 小节抽走琶音，留出两小节轻打击。 | [新版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/04/take/mix.mp3) · [旧版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/04/previous/mix.mp3)<br>[WAV](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/04/take/mix.wav) · [配方](examples/qq-games-pads/04/take/recipe.json) |
-| [<img src="examples/qq-games-pads/05/reference.png" alt="天天酷跑参考图" width="180">](examples/qq-games-pads/05/reference.png) | **天天酷跑**<br>《腾空》<br>96 BPM · C | 第 5 秒抽走贝斯表现腾空，第 10 秒贝斯回归表现落地。 | [新版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/05/take/mix.mp3) · [旧版 MP3](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/05/previous/mix.mp3)<br>[WAV](https://github.com/popzier/music-creator/raw/refs/heads/main/examples/qq-games-pads/05/take/mix.wav) · [配方](examples/qq-games-pads/05/take/recipe.json) |
-
-已克隆仓库时，打开 `examples/qq-games-pads/index.html` 即可离线试听。游戏图片仅作输入示例，版权归各自权利人所有。查看[图片出处及复现步骤](examples/qq-games-pads/README.md)。
+在仓库中打开 `examples/qq-games-pads/index.html`，可以独听乐器、按小节跳转。每首的配方保存在对应编号的 `take/recipe.json` 中。图片版权归各自权利人所有。
 
 ## 安装
 

@@ -18,32 +18,28 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);gap:22px;
 .cell.on.lit,.cell.on:hover{background:var(--h);box-shadow:0 0 10px color-mix(in srgb,var(--h) 24%,transparent)}
 .cell.lit{outline:1px solid #ffffff48}.num,.role{font-size:12px;height:27px;color:var(--sub);text-align:center}
 .role:not(:disabled){color:var(--h);font-weight:600}.role.sel{border-bottom:2px solid}.role:disabled{color:#777f89;cursor:default}.num.lit{color:var(--lime)}
-#info{margin:15px 0;font-size:13px;color:#d3d9de}#grid.old{opacity:.45}
-#pick{display:flex;gap:4px;border-radius:10px;background:#080a0c;padding:4px;margin:0 0 14px}
-#pick button{flex:1;border-radius:8px;padding:7px;color:#c0c7cc;font-size:13px}
-#pick .sel{background:var(--lime);color:#14210e;font-weight:600}
+#info{margin:15px 0;font-size:13px;color:#d3d9de}
 #status{font-size:13px;color:var(--lime);margin:12px 0 2px}
 footer{margin-top:20px;color:var(--sub);font-size:12px}
 @media(max-width:1050px){nav img{display:none}nav button{justify-content:center;text-align:center}.panel{padding:12px}#grid{gap:4px}}
 @media(max-width:840px){main{grid-template-columns:1fr}#pic{height:clamp(205px,53vw,400px)}nav button{padding:7px 0}nav{gap:4px}}
 @media(max-width:560px){body{padding:16px 10px}h1{font-size:18px}.pill{font-size:12px;padding:5px 9px}nav button{font-size:12px}nav small{font-size:10px}nav{margin:13px 0}.panel{padding:10px}.links{font-size:12px}.ctrl{gap:9px}#play{width:40px;height:40px}#time,.role{font-size:11px}h2{font-size:15px}#grid{gap:3px;grid-template-columns:18px repeat(8,minmax(0,1fr))}}
 </style>
-<header><div><div class="brand">music-creator　/　PAD MIX</div><h1>五张游戏图 · 八通道编曲</h1></div><a href="five-pad-mixes.zip" class="pill" download>下载五首新版 ↓</a></header>
+<header><div><div class="brand">music-creator　/　PAD MIX</div><h1>五张游戏图 · 八通道编曲</h1></div><a href="five-pad-mixes.zip" class="pill" download>下载五首配乐 ↓</a></header>
 <nav id="nav"></nav><main><section>
-<div id="pick"><button id="new">新版 · 按小节</button><button id="old">上一版 · 自由切分</button></div>
 <img id="pic" alt="">
 <div class="ctrl"><button id="play" aria-label="播放或暂停">▶</button><div id="title"><h2 id="name"></h2><small id="meta"></small></div><span id="time"></span></div>
 <input id="seek" aria-label="进度" type="range" min="0" max="15" value="0" step=".01">
-<div class="links"><a id="mp3" download>新版 MP3 ↓</a><a id="wav" download>WAV ↓</a><a id="recipe" download>配方</a><a id="source" download>音轨来源</a></div>
+<div class="links"><a id="mp3" download>MP3 ↓</a><a id="wav" download>WAV ↓</a><a id="recipe" download>配方</a><a id="source" download>音轨来源</a></div>
 <p id="info"></p>
-</section><section class="panel"><div class="line"><h2 id="head"></h2><button class="pill" id="mix">听新版合奏</button></div>
+</section><section class="panel"><div class="line"><h2 id="head"></h2><button class="pill" id="mix">听合奏</button></div>
 <div id="grid"></div>
 <div id="status"></div>
-<div class="sub">每行一小节，亮色表示该通道正在发声。点通道名可独听，点方格从该小节播放新版。</div>
+<div class="sub">每行一小节，亮色表示该通道正在发声。点通道名可独听，点方格从该小节播放。</div>
 </section></main>
-<footer>每首 15 秒。新版使用 deadrobotmusic 的 CC0 独立分轨。仅参考 Launchpad 的通道分类与触发方式。新旧切换保持相同的播放时间。游戏图片仅作配乐示例，版权归各自权利人所有。</footer>
+<footer>每首 15 秒。新版使用 deadrobotmusic 的 CC0 独立分轨。仅参考 Launchpad 的通道分类与触发方式。游戏图片仅作配乐示例，版权归各自权利人所有。</footer>
 <audio id="audio" preload="auto"></audio><script>
-const games=[{"name": "QQ 堂", "title": "方格跳步", "folder": "01", "pic": "01/reference.png", "recipe": {"engine": "cc0-loops", "text": "格子和金球用轻快的琴声表现。先让鼓和钢琴跑一小节，滑音和贝斯再一起加入，最后两小节撤掉贝斯。", "mode": "video", "seconds": 15, "bpm": 112, "key": "D#", "kit": "kthnxbye", "pads": {"drums": {"id": "fs-699081", "db": -4}, "bass": {"id": "fs-699079", "db": -2}, "chords": {"id": "fs-699085", "db": -1}, "lead": {"id": "fs-699080", "db": -6}}, "scenes": [{"bar": 1, "on": ["drums", "chords"]}, {"bar": 2, "on": ["drums", "bass", "chords", "lead"]}, {"bar": 6, "on": ["drums", "chords", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699081", "src": "01/solo/fs-699081.mp3", "pack": "KTHNXBYE", "part": "Drums", "first": 0}, {"role": "bass", "id": "fs-699079", "src": "01/solo/fs-699079.mp3", "pack": "KTHNXBYE", "part": "Bass", "first": 2.142857142857143}, {"role": "chords", "id": "fs-699085", "src": "01/solo/fs-699085.mp3", "pack": "KTHNXBYE", "part": "Piano", "first": 0}, {"role": "lead", "id": "fs-699080", "src": "01/solo/fs-699080.mp3", "pack": "KTHNXBYE", "part": "Bonus Lead Solo", "first": 2.142857142857143}], "previous": 131, "events": 4}, {"name": "QQ 幻想", "title": "云纹小调", "folder": "02", "pic": "02/reference.jpg", "recipe": {"engine": "cc0-loops", "text": "画面留白多，整段不放鼓。钢琴先独奏，吉他从第三小节接入，后半段用两小节长音托住吉他，再回钢琴。", "mode": "video", "seconds": 15, "bpm": 128, "key": "G", "kit": "in-the-clouds", "pads": {"chords": {"id": "fs-699057", "db": -2}, "lead": {"id": "fs-699064", "db": -5}, "texture": {"id": "fs-699065", "db": -8}}, "scenes": [{"bar": 1, "on": ["chords"]}, {"bar": 3, "on": ["chords", "lead"]}, {"bar": 5, "on": ["lead", "texture"]}, {"bar": 7, "on": ["chords", "lead"]}]}, "tracks": [{"role": "chords", "id": "fs-699057", "src": "02/solo/fs-699057.mp3", "pack": "In The Clouds", "part": "Cute Piano Harmony", "first": 0}, {"role": "lead", "id": "fs-699064", "src": "02/solo/fs-699064.mp3", "pack": "In The Clouds", "part": "Guitar", "first": 3.75}, {"role": "texture", "id": "fs-699065", "src": "02/solo/fs-699065.mp3", "pack": "In The Clouds", "part": "Melodic Drone", "first": 7.5}], "previous": 62, "events": 4}, {"name": "QQ 三国", "title": "隔阵应答", "folder": "03", "pic": "03/reference.png", "recipe": {"engine": "cc0-loops", "text": "两边武将相对，沿用一条鼓组。上半段是竖琴，吉他在第五小节接过来，两小节后交还给竖琴。", "mode": "video", "seconds": 15, "bpm": 128, "key": "Gm", "kit": "incarnation", "pads": {"drums": {"id": "fs-699070", "db": -3}, "bass": {"id": "fs-699069", "db": -2}, "chords": {"id": "fs-699072", "db": -4}, "lead": {"id": "fs-699073", "db": -3}}, "scenes": [{"bar": 1, "on": ["drums", "lead"]}, {"bar": 3, "on": ["drums", "bass", "lead"]}, {"bar": 5, "on": ["drums", "bass", "chords"]}, {"bar": 7, "on": ["drums", "bass", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699070", "src": "03/solo/fs-699070.mp3", "pack": "Incarnation", "part": "Drums", "first": 0}, {"role": "bass", "id": "fs-699069", "src": "03/solo/fs-699069.mp3", "pack": "Incarnation", "part": "Bass", "first": 3.75}, {"role": "chords", "id": "fs-699072", "src": "03/solo/fs-699072.mp3", "pack": "Incarnation", "part": "Glitchy Floating Guitar", "first": 7.5}, {"role": "lead", "id": "fs-699073", "src": "03/solo/fs-699073.mp3", "pack": "Incarnation", "part": "Harp Chops", "first": 0}], "previous": 94, "events": 5}, {"name": "英雄联盟", "title": "对峙", "folder": "04", "pic": "04/reference.jpg", "recipe": {"engine": "cc0-loops", "text": "蓝红双方对峙，低音贯穿。第三小节加入重鼓，第五小节抽走琶音换轻打击，最后两小节琶音回归。", "mode": "video", "seconds": 15, "bpm": 128, "key": "Dm", "kit": "on-the-run", "pads": {"drums": {"id": "fs-699106", "db": -4}, "percussion": {"id": "fs-699109", "db": -14}, "bass": {"id": "fs-699105", "db": -2}, "lead": {"id": "fs-699111", "db": -4}}, "scenes": [{"bar": 1, "on": ["bass", "lead"]}, {"bar": 3, "on": ["drums", "bass", "lead"]}, {"bar": 5, "on": ["drums", "percussion", "bass"]}, {"bar": 7, "on": ["drums", "bass", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699106", "src": "04/solo/fs-699106.mp3", "pack": "On The Run", "part": "Drums", "first": 3.75}, {"role": "percussion", "id": "fs-699109", "src": "04/solo/fs-699109.mp3", "pack": "On The Run", "part": "Percussion", "first": 7.5}, {"role": "bass", "id": "fs-699105", "src": "04/solo/fs-699105.mp3", "pack": "On The Run", "part": "Bass", "first": 0}, {"role": "lead", "id": "fs-699111", "src": "04/solo/fs-699111.mp3", "pack": "On The Run", "part": "Suspense Melody", "first": 0}], "previous": 48, "events": 5}, {"name": "天天酷跑", "title": "腾空", "folder": "05", "pic": "05/reference.png", "recipe": {"engine": "cc0-loops", "text": "迎面冲刺。鼓组和主奏持续六小节，中间两小节用铺底替换贝斯表现腾空，贝斯回来时落地。", "mode": "video", "seconds": 15, "bpm": 96, "key": "C", "kit": "detached", "pads": {"drums": {"id": "fs-699049", "db": -1}, "bass": {"id": "fs-699045", "db": -2}, "lead": {"id": "fs-699047", "db": -5}, "texture": {"id": "fs-699051", "db": -8}}, "scenes": [{"bar": 1, "on": ["drums", "bass", "lead"]}, {"bar": 3, "on": ["drums", "lead", "texture"]}, {"bar": 5, "on": ["drums", "bass", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699049", "src": "05/solo/fs-699049.mp3", "pack": "Detached", "part": "Drums", "first": 0}, {"role": "bass", "id": "fs-699045", "src": "05/solo/fs-699045.mp3", "pack": "Detached", "part": "Bass SC", "first": 0}, {"role": "lead", "id": "fs-699047", "src": "05/solo/fs-699047.mp3", "pack": "Detached", "part": "Distorted Lead SC", "first": 0}, {"role": "texture", "id": "fs-699051", "src": "05/solo/fs-699051.mp3", "pack": "Detached", "part": "Pad SC", "first": 5}], "previous": 77, "events": 5}], $=id=>document.getElementById(id),a=$('audio');
+const games=[{"name": "QQ 堂", "title": "方格跳步", "folder": "01", "pic": "01/reference.png", "recipe": {"engine": "cc0-loops", "text": "格子和金球用轻快的琴声表现。先让鼓和钢琴跑一小节，滑音和贝斯再一起加入，最后两小节撤掉贝斯。", "mode": "video", "seconds": 15, "bpm": 112, "key": "D#", "kit": "kthnxbye", "pads": {"drums": {"id": "fs-699081", "db": -4}, "bass": {"id": "fs-699079", "db": -2}, "chords": {"id": "fs-699085", "db": -1}, "lead": {"id": "fs-699080", "db": -6}}, "scenes": [{"bar": 1, "on": ["drums", "chords"]}, {"bar": 2, "on": ["drums", "bass", "chords", "lead"]}, {"bar": 6, "on": ["drums", "chords", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699081", "src": "01/solo/fs-699081.mp3", "pack": "KTHNXBYE", "part": "Drums", "first": 0}, {"role": "bass", "id": "fs-699079", "src": "01/solo/fs-699079.mp3", "pack": "KTHNXBYE", "part": "Bass", "first": 2.142857142857143}, {"role": "chords", "id": "fs-699085", "src": "01/solo/fs-699085.mp3", "pack": "KTHNXBYE", "part": "Piano", "first": 0}, {"role": "lead", "id": "fs-699080", "src": "01/solo/fs-699080.mp3", "pack": "KTHNXBYE", "part": "Bonus Lead Solo", "first": 2.142857142857143}], "events": 4}, {"name": "QQ 幻想", "title": "云纹小调", "folder": "02", "pic": "02/reference.jpg", "recipe": {"engine": "cc0-loops", "text": "画面留白多，整段不放鼓。钢琴先独奏，吉他从第三小节接入，后半段用两小节长音托住吉他，再回钢琴。", "mode": "video", "seconds": 15, "bpm": 128, "key": "G", "kit": "in-the-clouds", "pads": {"chords": {"id": "fs-699057", "db": -2}, "lead": {"id": "fs-699064", "db": -5}, "texture": {"id": "fs-699065", "db": -8}}, "scenes": [{"bar": 1, "on": ["chords"]}, {"bar": 3, "on": ["chords", "lead"]}, {"bar": 5, "on": ["lead", "texture"]}, {"bar": 7, "on": ["chords", "lead"]}]}, "tracks": [{"role": "chords", "id": "fs-699057", "src": "02/solo/fs-699057.mp3", "pack": "In The Clouds", "part": "Cute Piano Harmony", "first": 0}, {"role": "lead", "id": "fs-699064", "src": "02/solo/fs-699064.mp3", "pack": "In The Clouds", "part": "Guitar", "first": 3.75}, {"role": "texture", "id": "fs-699065", "src": "02/solo/fs-699065.mp3", "pack": "In The Clouds", "part": "Melodic Drone", "first": 7.5}], "events": 4}, {"name": "QQ 三国", "title": "隔阵应答", "folder": "03", "pic": "03/reference.png", "recipe": {"engine": "cc0-loops", "text": "两边武将相对，沿用一条鼓组。上半段是竖琴，吉他在第五小节接过来，两小节后交还给竖琴。", "mode": "video", "seconds": 15, "bpm": 128, "key": "Gm", "kit": "incarnation", "pads": {"drums": {"id": "fs-699070", "db": -3}, "bass": {"id": "fs-699069", "db": -2}, "chords": {"id": "fs-699072", "db": -4}, "lead": {"id": "fs-699073", "db": -3}}, "scenes": [{"bar": 1, "on": ["drums", "lead"]}, {"bar": 3, "on": ["drums", "bass", "lead"]}, {"bar": 5, "on": ["drums", "bass", "chords"]}, {"bar": 7, "on": ["drums", "bass", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699070", "src": "03/solo/fs-699070.mp3", "pack": "Incarnation", "part": "Drums", "first": 0}, {"role": "bass", "id": "fs-699069", "src": "03/solo/fs-699069.mp3", "pack": "Incarnation", "part": "Bass", "first": 3.75}, {"role": "chords", "id": "fs-699072", "src": "03/solo/fs-699072.mp3", "pack": "Incarnation", "part": "Glitchy Floating Guitar", "first": 7.5}, {"role": "lead", "id": "fs-699073", "src": "03/solo/fs-699073.mp3", "pack": "Incarnation", "part": "Harp Chops", "first": 0}], "events": 5}, {"name": "英雄联盟", "title": "对峙", "folder": "04", "pic": "04/reference.jpg", "recipe": {"engine": "cc0-loops", "text": "蓝红双方对峙，低音贯穿。第三小节加入重鼓，第五小节抽走琶音换轻打击，最后两小节琶音回归。", "mode": "video", "seconds": 15, "bpm": 128, "key": "Dm", "kit": "on-the-run", "pads": {"drums": {"id": "fs-699106", "db": -4}, "percussion": {"id": "fs-699109", "db": -14}, "bass": {"id": "fs-699105", "db": -2}, "lead": {"id": "fs-699111", "db": -4}}, "scenes": [{"bar": 1, "on": ["bass", "lead"]}, {"bar": 3, "on": ["drums", "bass", "lead"]}, {"bar": 5, "on": ["drums", "percussion", "bass"]}, {"bar": 7, "on": ["drums", "bass", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699106", "src": "04/solo/fs-699106.mp3", "pack": "On The Run", "part": "Drums", "first": 3.75}, {"role": "percussion", "id": "fs-699109", "src": "04/solo/fs-699109.mp3", "pack": "On The Run", "part": "Percussion", "first": 7.5}, {"role": "bass", "id": "fs-699105", "src": "04/solo/fs-699105.mp3", "pack": "On The Run", "part": "Bass", "first": 0}, {"role": "lead", "id": "fs-699111", "src": "04/solo/fs-699111.mp3", "pack": "On The Run", "part": "Suspense Melody", "first": 0}], "events": 5}, {"name": "天天酷跑", "title": "腾空", "folder": "05", "pic": "05/reference.png", "recipe": {"engine": "cc0-loops", "text": "迎面冲刺。鼓组和主奏持续六小节，中间两小节用铺底替换贝斯表现腾空，贝斯回来时落地。", "mode": "video", "seconds": 15, "bpm": 96, "key": "C", "kit": "detached", "pads": {"drums": {"id": "fs-699049", "db": -1}, "bass": {"id": "fs-699045", "db": -2}, "lead": {"id": "fs-699047", "db": -5}, "texture": {"id": "fs-699051", "db": -8}}, "scenes": [{"bar": 1, "on": ["drums", "bass", "lead"]}, {"bar": 3, "on": ["drums", "lead", "texture"]}, {"bar": 5, "on": ["drums", "bass", "lead"]}]}, "tracks": [{"role": "drums", "id": "fs-699049", "src": "05/solo/fs-699049.mp3", "pack": "Detached", "part": "Drums", "first": 0}, {"role": "bass", "id": "fs-699045", "src": "05/solo/fs-699045.mp3", "pack": "Detached", "part": "Bass SC", "first": 0}, {"role": "lead", "id": "fs-699047", "src": "05/solo/fs-699047.mp3", "pack": "Detached", "part": "Distorted Lead SC", "first": 0}, {"role": "texture", "id": "fs-699051", "src": "05/solo/fs-699051.mp3", "pack": "Detached", "part": "Pad SC", "first": 5}], "events": 5}], $=id=>document.getElementById(id),a=$('audio');
 const roles={drums:['鼓组','#ffac67'],percussion:['打击','#f4cf63'],bass:['贝斯','#b299ff'],chords:['和声','#55dcca'],lead:['主奏','#c5f580'],texture:['铺底','#7dbbfb'],vocal:['人声','#ec91c7'],fx:['效果','#f38678']};
 // Browsers can ignore download for sibling file: URLs. Keep the player open.
 if(location.protocol==='file:'){
@@ -52,39 +48,36 @@ if(location.protocol==='file:'){
   link.textContent=link.textContent.replace(' ↓',' ↗');
  }
 }
-let g,solo,old=false,offset=0;
+let g,solo,offset=0;
 function sync(){
  const pos=a.currentTime||0, bar=Math.floor(pos*g.recipe.bpm/240)+1;
  $('play').textContent=a.paused?'▶':'Ⅱ';$('time').textContent=pos.toFixed(1)+' / 15 s';$('seek').value=pos;
- document.querySelectorAll('[data-bar]').forEach(b=>b.classList.toggle('lit',!old&&+b.dataset.bar===bar&&(!solo||!b.dataset.role||b.dataset.role===solo.role)));
+ document.querySelectorAll('[data-bar]').forEach(b=>b.classList.toggle('lit',+b.dataset.bar===bar&&(!solo||!b.dataset.role||b.dataset.role===solo.role)));
 }
 function start(){a.play().catch(e=>{if(e.name!=='AbortError')$('status').textContent='音频读取失败'})}
-function loadTrack(t,previous,at,play=true){
- solo=t;old=previous;offset=at>=14.98?0:at;
- a.src=old?g.folder+'/previous/mix.mp3':t?t.src:g.folder+'/take/mix.mp3';
- $('old').classList.toggle('sel',old);$('new').classList.toggle('sel',!old&&!t);
- $('grid').classList.toggle('old',old);
+function loadTrack(t,at,play=true){
+ solo=t;offset=at>=14.98?0:at;
+ a.src=t?t.src:g.folder+'/take/mix.mp3';
  document.querySelectorAll('.role').forEach(b=>b.classList.toggle('sel',b.dataset.role===t?.role));
- $('status').textContent=old?'上一版正在使用自由切分。上方显示新版编排。':t?'独听 · '+roles[t.role][0]+' / '+t.part:'新版 · '+g.tracks[0].pack+' · '+g.tracks.length+' 条独立分轨';
- $('meta').textContent=old?'上一版 · '+g.previous+' 个片段':g.recipe.bpm+' BPM　'+g.recipe.key+'　'+g.events+' 个片段';
+ $('status').textContent=t?'独听 · '+roles[t.role][0]+' / '+t.part:'合奏 · '+g.tracks[0].pack+' · '+g.tracks.length+' 条独立分轨';
+ $('meta').textContent=g.recipe.bpm+' BPM　'+g.recipe.key+'　'+g.events+' 个片段';
  if(play)start();sync()
 }
 a.onloadedmetadata=()=>{if(offset){a.currentTime=offset;offset=0}sync()};a.ontimeupdate=a.onplay=a.onpause=a.onended=sync;
 $('seek').oninput=e=>{a.currentTime=+e.target.value;sync()};$('play').onclick=()=>a.paused?start():a.pause();
-$('new').onclick=$('mix').onclick=()=>loadTrack(null,false,a.currentTime);
-$('old').onclick=()=>loadTrack(null,true,a.currentTime);
+$('mix').onclick=()=>loadTrack(null,a.currentTime);
 function show(x){
  const play=!a.paused;g=x;
  const p=x.recipe,bars=Math.round(p.bpm*15/240),d=g.folder+'/take/';
  $('pic').src=g.pic;$('pic').alt=g.name;$('name').textContent=g.name+' · '+g.title;$('info').textContent=p.text;
- $('head').textContent='新版编排 · '+bars+' 小节';
+ $('head').textContent='按小节编排 · '+bars+' 小节';
  for(const ext of ['mp3','wav']){const el=$(ext);el.href=d+'mix.'+ext;el.download=g.name+'-'+g.title+'.'+ext}
  $('recipe').href=d+'recipe.json';$('source').href=d+'sources.json';
  const grid=$('grid');grid.replaceChildren(document.createElement('span'));
  for(const [k,[label,h]] of Object.entries(roles)){
   const t=g.tracks.find(t=>t.role===k),b=document.createElement('button');
   b.className='role';b.dataset.role=k;b.textContent=label;b.disabled=!t;b.style.setProperty('--h',h);
-  if(t){b.title=t.part;b.onclick=()=>solo===t?loadTrack(null,false,a.currentTime):loadTrack(t,false,t.first)}
+  if(t){b.title=t.part;b.onclick=()=>solo===t?loadTrack(null,a.currentTime):loadTrack(t,t.first)}
   grid.append(b)
  }
  for(let n=1;n<=bars;n++){
@@ -94,10 +87,10 @@ function show(x){
    const c=document.createElement('button'),on=scene.on.includes(k);
    c.className=on?'cell on':'cell';c.dataset.role=k;c.dataset.bar=n;c.style.setProperty('--h',h);
    c.title='第 '+n+' 小节 · '+name+(on?' · '+g.tracks.find(t=>t.role===k).part:' · 空');
-   c.onclick=()=>loadTrack(null,false,(n-1)*240/p.bpm);grid.append(c);
+   c.onclick=()=>loadTrack(null,(n-1)*240/p.bpm);grid.append(c);
   }
  }
- Array.from($('nav').children).forEach((b,i)=>b.classList.toggle('sel',games[i]===g));loadTrack(null,false,0,play)
+ Array.from($('nav').children).forEach((b,i)=>b.classList.toggle('sel',games[i]===g));loadTrack(null,0,play)
 }
 for(const x of games){const b=document.createElement('button');b.innerHTML='<img src="'+x.pic+'" alt=""><span>'+x.name+'<small>'+x.title+'</small></span>';b.onclick=()=>show(x);$('nav').append(b)}
 show(games[0])
